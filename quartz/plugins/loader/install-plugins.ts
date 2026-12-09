@@ -1,4 +1,6 @@
-#!/usr/bin/env node
+npx quartz plugin install --from-config
+npx quartz plugin prune
+npx quartz plugin doctor#!/usr/bin/env node
 import fs from "fs"
 import path from "path"
 import YAML from "yaml"
