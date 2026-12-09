@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Glass Monasteries
 title: The Glass Monasteries
-created: 2026-11-12T18:08:42.150Z
+created: 2026-12-09T12:50:17.387Z
 modified: 2026-10-03T19:22:03.119Z
 published: 2026-10-03T19:22:03.119Z
 ---

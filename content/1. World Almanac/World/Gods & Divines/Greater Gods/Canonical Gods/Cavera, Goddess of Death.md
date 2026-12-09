@@ -4,7 +4,7 @@ aliases:
   - Cavera
   - cavera, goddess of death
 title: Cavera, Goddess of Death
-created: 2026-11-21T13:28:41.631Z
+created: 2026-12-09T12:50:17.217Z
 modified: 2026-09-26T17:18:39.500Z
 published: 2026-09-26T17:18:39.500Z
 tags:

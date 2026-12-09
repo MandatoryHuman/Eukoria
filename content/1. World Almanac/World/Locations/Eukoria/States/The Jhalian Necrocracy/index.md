@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Jhalian Necrocracy
 title: The Jhalian Necrocracy
-created: 2026-11-21T13:28:41.847Z
+created: 2026-12-09T12:50:17.439Z
 modified: 2026-10-07T10:53:34.329Z
 published: 2026-10-07T10:53:34.329Z
 tags:

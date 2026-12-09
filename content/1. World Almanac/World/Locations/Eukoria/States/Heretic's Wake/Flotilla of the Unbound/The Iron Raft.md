@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Iron Raft
 title: The Iron Raft
-created: 2026-11-12T18:08:42.100Z
+created: 2026-12-09T12:50:17.332Z
 modified: 2026-10-03T19:22:03.099Z
 published: 2026-10-03T19:22:03.099Z
 ---

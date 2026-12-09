@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Kazarn Hegemony
 title: The Kazarn Hegemony
-created: 2026-11-21T13:28:41.855Z
+created: 2026-12-09T12:50:17.448Z
 modified: 2026-10-07T09:41:17.582Z
 published: 2026-10-07T09:41:17.582Z
 tags:

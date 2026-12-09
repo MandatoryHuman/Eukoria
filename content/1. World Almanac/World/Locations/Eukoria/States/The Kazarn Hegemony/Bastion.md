@@ -3,7 +3,7 @@ publish: true
 aliases:
   - bastion
 title: Bastion
-created: 2026-11-21T13:28:41.853Z
+created: 2026-12-09T12:50:17.446Z
 modified: 2026-10-03T19:22:03.145Z
 published: 2026-10-03T19:22:03.145Z
 capital: ""

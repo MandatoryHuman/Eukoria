@@ -4,7 +4,7 @@ aliases:
   - The Sovereign Heptarchy of Idgorna
   - Idgorna
 title: The Sovereign Heptarchy of Idgorna
-created: 2026-11-21T13:28:41.909Z
+created: 2026-12-09T12:50:17.503Z
 modified: 2026-10-07T09:41:17.591Z
 published: 2026-10-07T09:41:17.591Z
 tags:

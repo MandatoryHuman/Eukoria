@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Heartwood Shrine
 title: The Heartwood Shrine
-created: 2026-11-12T18:08:42.181Z
+created: 2026-12-09T12:50:17.421Z
 modified: 2026-10-03T19:22:03.129Z
 published: 2026-10-03T19:22:03.129Z
 ---

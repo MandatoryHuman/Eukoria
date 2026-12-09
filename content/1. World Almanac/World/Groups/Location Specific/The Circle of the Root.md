@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Circle of the Root
 title: The Circle of the Root
-created: 2026-11-21T13:28:41.704Z
+created: 2026-12-09T12:50:17.293Z
 modified: 2026-09-26T17:18:39.577Z
 published: 2026-09-26T17:18:39.577Z
 allies: ""

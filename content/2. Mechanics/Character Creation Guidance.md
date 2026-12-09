@@ -3,7 +3,7 @@ publish: true
 aliases:
   - character creation guidance
 title: Character Creation Guidance
-created: 2026-11-12T18:08:42.324Z
+created: 2026-12-09T12:50:17.583Z
 modified: 2026-09-21T23:19:18.797Z
 published: 2026-09-21T23:19:18.797Z
 ---

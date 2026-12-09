@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Heretic's Wake
 title: Heretic's Wake
-created: 2026-11-21T13:28:41.733Z
+created: 2026-12-09T12:50:17.324Z
 modified: 2026-10-07T09:42:11.053Z
 published: 2026-10-07T09:42:11.053Z
 tags:

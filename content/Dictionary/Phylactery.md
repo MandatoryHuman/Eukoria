@@ -3,7 +3,7 @@ publish: true
 aliases:
   - phylactery
 title: Phylactery
-created: 2026-11-12T18:08:42.557Z
+created: 2026-12-09T12:50:17.886Z
 modified: 2026-09-21T23:19:18.857Z
 published: 2026-09-21T23:19:18.857Z
 ---

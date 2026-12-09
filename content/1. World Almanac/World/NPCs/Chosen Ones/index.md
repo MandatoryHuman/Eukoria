@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Chosen Ones
 title: Chosen Ones
-created: 2026-11-12T18:08:42.296Z
+created: 2026-12-09T12:50:17.551Z
 modified: 2026-09-21T23:19:18.903Z
 published: 2026-09-21T23:19:18.903Z
 ---

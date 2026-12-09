@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Anchors
 title: Anchors
-created: 2026-11-12T18:08:42.398Z
+created: 2026-12-09T12:50:17.667Z
 modified: 2026-09-21T23:19:18.799Z
 published: 2026-09-21T23:19:18.799Z
 ---

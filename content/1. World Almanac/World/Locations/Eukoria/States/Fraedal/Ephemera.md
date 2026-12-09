@@ -3,7 +3,7 @@ publish: true
 aliases:
   - ephemera
 title: Ephemera
-created: 2026-11-21T13:28:41.726Z
+created: 2026-12-09T12:50:17.315Z
 modified: 2026-10-07T09:41:17.562Z
 published: 2026-10-07T09:41:17.562Z
 tags:

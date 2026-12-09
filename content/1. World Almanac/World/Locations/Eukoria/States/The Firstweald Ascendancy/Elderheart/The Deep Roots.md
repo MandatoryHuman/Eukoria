@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Deep Roots
 title: The Deep Roots
-created: 2026-11-12T18:08:42.179Z
+created: 2026-12-09T12:50:17.419Z
 modified: 2026-10-03T19:22:03.129Z
 published: 2026-10-03T19:22:03.129Z
 ---

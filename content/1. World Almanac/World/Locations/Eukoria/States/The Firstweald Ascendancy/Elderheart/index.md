@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Elderheart
 title: Elderheart
-created: 2026-11-21T13:28:41.821Z
+created: 2026-12-09T12:50:17.414Z
 modified: 2026-10-07T09:43:23.595Z
 published: 2026-10-07T09:43:23.595Z
 tags:

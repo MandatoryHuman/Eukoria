@@ -3,7 +3,7 @@ publish: true
 aliases:
   - world-oak
 title: World-Oak
-created: 2026-11-12T18:08:42.185Z
+created: 2026-12-09T12:50:17.427Z
 modified: 2026-10-03T19:22:03.140Z
 published: 2026-10-03T19:22:03.140Z
 ---

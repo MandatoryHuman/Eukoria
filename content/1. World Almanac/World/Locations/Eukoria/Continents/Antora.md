@@ -3,7 +3,7 @@ publish: true
 aliases:
   - antora
 title: Antora
-created: 2026-11-21T13:28:41.717Z
+created: 2026-12-09T12:50:17.304Z
 modified: 2026-10-07T09:41:57.739Z
 published: 2026-10-07T09:41:57.739Z
 tags:

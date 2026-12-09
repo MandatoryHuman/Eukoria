@@ -4,7 +4,7 @@ aliases:
   - Vellora
   - vellora, goddess of sea and storms
 title: Vellora, Goddess of Sea and Storms
-created: 2026-11-21T13:28:41.642Z
+created: 2026-12-09T12:50:17.228Z
 modified: 2026-09-26T17:18:39.523Z
 published: 2026-09-26T17:18:39.523Z
 tags:

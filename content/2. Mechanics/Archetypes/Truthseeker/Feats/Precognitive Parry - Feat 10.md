@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Precognitive Parry
 title: Precognitive Parry
-created: 2026-11-21T13:28:42.033Z
+created: 2026-12-09T12:50:17.632Z
 modified: 2026-09-26T17:18:39.736Z
 published: 2026-09-26T17:18:39.736Z
 tags:

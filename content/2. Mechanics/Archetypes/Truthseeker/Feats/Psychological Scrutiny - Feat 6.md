@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Psychological Scrutiny
 title: Psychological Scrutiny
-created: 2026-11-21T13:28:42.038Z
+created: 2026-12-09T12:50:17.636Z
 modified: 2026-09-26T17:18:39.739Z
 published: 2026-09-26T17:18:39.739Z
 tags:

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - traditions of magic
 title: Traditions of Magic
-created: 2026-11-12T18:08:42.286Z
+created: 2026-12-09T12:50:17.540Z
 modified: 2026-09-21T23:19:18.903Z
 published: 2026-09-21T23:19:18.903Z
 ---

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Bough-Walks
 title: The Bough-Walks
-created: 2026-11-12T18:08:42.175Z
+created: 2026-12-09T12:50:17.417Z
 modified: 2026-10-03T19:22:03.126Z
 published: 2026-10-03T19:22:03.126Z
 ---

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - tralicor
 title: Tralicor
-created: 2026-11-21T13:28:41.919Z
+created: 2026-12-09T12:50:17.514Z
 modified: 2026-10-03T19:22:03.167Z
 published: 2026-10-03T19:22:03.167Z
 tags:

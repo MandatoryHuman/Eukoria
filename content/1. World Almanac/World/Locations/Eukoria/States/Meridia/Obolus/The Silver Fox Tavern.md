@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Silver Fox Tavern
 title: The Silver Fox Tavern
-created: 2026-11-12T18:08:42.121Z
+created: 2026-12-09T12:50:17.356Z
 modified: 2026-10-03T19:22:03.107Z
 published: 2026-10-03T19:22:03.107Z
 ---

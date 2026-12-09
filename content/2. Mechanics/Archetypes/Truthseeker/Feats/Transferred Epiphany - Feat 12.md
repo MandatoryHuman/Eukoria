@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Transferred Epiphany
 title: Transferred Epiphany
-created: 2026-11-21T13:28:42.044Z
+created: 2026-12-09T12:50:17.643Z
 modified: 2026-09-26T17:18:39.742Z
 published: 2026-09-26T17:18:39.742Z
 tags:

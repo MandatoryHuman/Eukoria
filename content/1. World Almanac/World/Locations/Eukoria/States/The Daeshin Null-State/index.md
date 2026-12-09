@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Daeshin Null-State
 title: The Daeshin Null-State
-created: 2026-11-21T13:28:41.782Z
+created: 2026-12-09T12:50:17.373Z
 modified: 2026-10-07T10:53:43.253Z
 published: 2026-10-07T10:53:43.253Z
 tags:

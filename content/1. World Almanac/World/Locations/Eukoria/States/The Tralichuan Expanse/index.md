@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Tralichuan Expanse
 title: The Tralichuan Expanse
-created: 2026-11-21T13:28:41.915Z
+created: 2026-12-09T12:50:17.510Z
 modified: 2026-10-07T09:41:17.599Z
 published: 2026-10-07T09:41:17.599Z
 tags:

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - basic essences
 title: Basic Essences
-created: 2026-11-12T18:08:42.281Z
+created: 2026-12-09T12:50:17.533Z
 modified: 2026-10-07T09:41:41.494Z
 published: 2026-10-07T09:41:41.494Z
 ---

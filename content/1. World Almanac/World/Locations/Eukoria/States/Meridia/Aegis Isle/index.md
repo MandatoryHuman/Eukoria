@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Aegis Isle
 title: Aegis Isle
-created: 2026-11-21T13:28:41.755Z
+created: 2026-12-09T12:50:17.346Z
 modified: 2026-10-03T19:22:03.103Z
 published: 2026-10-03T19:22:03.103Z
 tags:

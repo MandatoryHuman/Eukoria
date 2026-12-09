@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Word of Execution
 title: Word of Execution
-created: 2026-11-21T13:28:42.057Z
+created: 2026-12-09T12:50:17.656Z
 modified: 2026-09-26T17:18:39.751Z
 published: 2026-09-26T17:18:39.751Z
 tags:

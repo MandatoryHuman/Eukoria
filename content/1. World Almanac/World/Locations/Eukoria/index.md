@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Eukoria
 title: Eukoria
-created: 2026-11-12T18:08:42.072Z
+created: 2026-12-09T12:50:17.301Z
 modified: 2026-10-07T11:10:31.109Z
 published: 2026-10-07T11:10:31.109Z
 ---

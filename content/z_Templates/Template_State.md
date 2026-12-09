@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-11-21T13:28:42.264Z
+created: 2026-12-09T12:50:17.905Z
 modified: 2026-10-03T19:20:45.048Z
 published: 2026-10-03T19:20:45.048Z
 tags:

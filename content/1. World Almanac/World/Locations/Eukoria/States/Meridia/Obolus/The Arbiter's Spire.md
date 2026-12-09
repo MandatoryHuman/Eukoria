@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Arbiter's Spire
 title: The Arbiter's Spire
-created: 2026-11-12T18:08:42.118Z
+created: 2026-12-09T12:50:17.353Z
 modified: 2026-10-03T19:22:03.104Z
 published: 2026-10-03T19:22:03.104Z
 ---

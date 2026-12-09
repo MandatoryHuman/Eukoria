@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Canopy Crest
 title: The Canopy Crest
-created: 2026-11-12T18:08:42.177Z
+created: 2026-12-09T12:50:17.418Z
 modified: 2026-10-03T19:22:03.127Z
 published: 2026-10-03T19:22:03.127Z
 ---

@@ -4,7 +4,7 @@ aliases:
   - Lethos
   - lethos, god of trickery
 title: Lethos, God of Trickery
-created: 2026-11-21T13:28:41.637Z
+created: 2026-12-09T12:50:17.222Z
 modified: 2026-09-26T17:18:39.513Z
 published: 2026-09-26T17:18:39.513Z
 enemy:

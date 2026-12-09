@@ -4,7 +4,7 @@ aliases:
   - Opiroth Dependancy
   - opiroth dependancy
 title: Opiroth Dependancy
-created: 2026-11-12T18:08:42.407Z
+created: 2026-12-09T12:50:17.678Z
 modified: 2026-10-07T10:58:14.948Z
 published: 2026-10-07T10:58:14.948Z
 tags:

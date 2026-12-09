@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Inevitable Hunt
 title: Inevitable Hunt
-created: 2026-11-21T13:28:42.026Z
+created: 2026-12-09T12:50:17.624Z
 modified: 2026-09-26T17:18:39.733Z
 published: 2026-09-26T17:18:39.733Z
 tags:

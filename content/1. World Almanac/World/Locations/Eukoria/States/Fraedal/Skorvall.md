@@ -3,7 +3,7 @@ publish: true
 aliases:
   - skorvall
 title: Skorvall
-created: 2026-11-21T13:28:41.730Z
+created: 2026-12-09T12:50:17.319Z
 modified: 2026-10-07T09:41:17.564Z
 published: 2026-10-07T09:41:17.564Z
 tags:
