@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Ranani
 title: Empress Ranani the Unbroken
-created: 2026-12-09T12:50:17.558Z
+created: 2027-01-01T14:43:25.169Z
 modified: 2026-10-07T09:42:48.253Z
 published: 2026-10-07T09:42:48.253Z
 tags:
@@ -21,6 +21,7 @@ pronouns: She/Her
 role: Empress and Supreme Naval Commander
 status: Alive
 ---
+
 
 > [!info]+ Details
 > **Pronouns:** She/Her

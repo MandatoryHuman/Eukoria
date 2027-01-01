@@ -3,7 +3,7 @@ publish: true
 aliases:
   - bastion
 title: Bastion
-created: 2026-12-09T12:50:17.446Z
+created: 2027-01-01T14:43:25.117Z
 modified: 2026-10-03T19:22:03.145Z
 published: 2026-10-03T19:22:03.145Z
 capital: ""
@@ -17,16 +17,17 @@ religions: ""
 ruler: ""
 ---
 
+
 > [!info]+ Details
-> **Capital:**
-> **Government:**
-> **Ruler:**
-> **Population:**
-> **Demographics:**
-> **Languages:**
-> **Religions:**
-> **Major Exports:**
-> **Major Imports:**
+> **Capital:** 
+> **Government:** 
+> **Ruler:** 
+> **Population:** 
+> **Demographics:** 
+> **Languages:** 
+> **Religions:** 
+> **Major Exports:** 
+> **Major Imports:** 
 
 (FLAG / EMBLEM IMAGE) (MAP IMAGE)
 

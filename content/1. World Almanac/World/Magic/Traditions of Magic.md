@@ -3,10 +3,11 @@ publish: true
 aliases:
   - traditions of magic
 title: Traditions of Magic
-created: 2026-12-09T12:50:17.540Z
+created: 2027-01-01T14:43:25.161Z
 modified: 2026-09-21T23:19:18.903Z
 published: 2026-09-21T23:19:18.903Z
 ---
+
 
 > [!quote|Author] Primer on Eukorian Thaumaturgy
 > "Magic is not a chaotic force to be tamed. It is a precise equation written in the language of the four Essences. Follow the wheel, and the universe will provide."

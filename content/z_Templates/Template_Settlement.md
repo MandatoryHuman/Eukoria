@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-12-09T12:50:17.903Z
+created: 2027-01-01T14:43:25.368Z
 modified: 2026-09-26T17:18:52.596Z
 published: 2026-09-26T17:18:52.596Z
 tags:
@@ -15,6 +15,7 @@ population: <% tp.system.prompt("Population?") %>
 ruler: <% tp.system.prompt("Ruler?") %>
 type: <% tp.system.suggester(\["Capital City", "City", "Town", "Village", "Outpost", "Ruins"], \["Capital City", "City", "Town", "Village", "Outpost", "Ruins"]) %>
 ---
+
 
 > [!info]+ Details
 > **Type:** <% tp.system.suggester(\["Capital City", "City", "Town", "Village", "Outpost", "Ruins"], \["Capital City", "City", "Town", "Village", "Outpost", "Ruins"]) %>

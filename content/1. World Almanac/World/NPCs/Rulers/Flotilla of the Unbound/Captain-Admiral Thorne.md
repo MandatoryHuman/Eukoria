@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Thorne
 title: Captain-Admiral Thorne
-created: 2026-12-09T12:50:17.576Z
+created: 2027-01-01T14:43:25.171Z
 modified: 2026-10-07T09:43:55.027Z
 published: 2026-10-07T09:43:55.027Z
 tags:
@@ -20,6 +20,7 @@ pronouns: He/Him
 role: Pirate Lord
 status: Undead
 ---
+
 
 > [!info]+ Details
 > **Pronouns:** He/Him

@@ -4,7 +4,7 @@ aliases:
   - Aethelgard
   - aethelgard, god of relics
 title: Aethelgard, God of Relics
-created: 2026-12-09T12:50:17.253Z
+created: 2027-01-01T14:43:25.025Z
 modified: 2026-09-26T17:18:39.544Z
 published: 2026-09-26T17:18:39.544Z
 alternate_domains: "[Protection](https://2e.aonprd.com/Domains.aspx?ID=90), [Creation](https://2e.aonprd.com/Domains.aspx?ID=68)"
@@ -31,6 +31,7 @@ religious_symbol: An iron chain tightly wrapping a spectral, glowing blue flame
 sacred_animal: Hermit Crab
 sacred_colours: Iron Gray and Ethereal Blue
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

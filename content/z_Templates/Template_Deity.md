@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-12-09T12:50:17.896Z
+created: 2027-01-01T14:43:25.362Z
 modified: 2026-09-26T17:18:52.588Z
 published: 2026-09-26T17:18:52.588Z
 tags:
@@ -33,6 +33,7 @@ sacred_animal: <% tp.system.prompt("Sacred Animal?") %>
 sacred_colours: <% tp.system.prompt("Sacred Colours?") %>
 ---
 
+
 > [!info]+ Details
 > **Category:** <% tp.system.suggester(\["Greater Gods", "Lesser Gods", "The Twins"], \["[[1. World Almanac/World/Gods & Divines/Greater Gods/index|Greater Gods]]", "[[1. World Almanac/World/Gods & Divines/Lesser Gods/index|Lesser Gods]]", "[[1. World Almanac/World/Gods & Divines/The Twins/index|The Twins]]"]) %>
 > **Aspects:** <% tp.system.prompt("Aspects? (e.g., Absence and Life)") %>
@@ -61,11 +62,11 @@ sacred_colours: <% tp.system.prompt("Sacred Colours?") %>
 ## [Divine Intercession](https://2e.aonprd.com/Rules.aspx?ID=804)
 
 > [!info]+ Details
-> **Minor Boon:**
-> **Moderate Boon:**
-> **Major Boon:**
+> **Minor Boon:** 
+> **Moderate Boon:** 
+> **Major Boon:** 
 
 > [!info]+ Details
-> **Minor Curse:**
-> **Moderate Curse:**
-> **Major Curse:**
+> **Minor Curse:** 
+> **Moderate Curse:** 
+> **Major Curse:** 

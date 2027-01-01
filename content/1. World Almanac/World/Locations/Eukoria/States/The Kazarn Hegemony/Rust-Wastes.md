@@ -3,7 +3,7 @@ publish: true
 aliases:
   - rust-wastes
 title: Rust-Wastes
-created: 2026-12-09T12:50:17.449Z
+created: 2027-01-01T14:43:25.119Z
 modified: 2026-10-07T10:53:34.331Z
 published: 2026-10-07T10:53:34.331Z
 tags:
@@ -16,13 +16,14 @@ size_length: ""
 type: ""
 ---
 
+
 > [!info]+ Details
-> **Type:**
-> **Region:**
-> **Size/Length:**
-> **Climate:**
-> **Danger Level:**
-> **Known For:**
+> **Type:** 
+> **Region:** 
+> **Size/Length:** 
+> **Climate:** 
+> **Danger Level:** 
+> **Known For:** 
 
 (LANDSCAPE / MAP IMAGE)
 

@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Gods of Dismagic
 title: Gods of Dismagic
-created: 2026-12-09T12:50:17.255Z
+created: 2027-01-01T14:43:25.026Z
 modified: 2026-09-30T15:04:59.564Z
 published: 2026-09-30T15:04:59.564Z
 tags:
   - Lore
 ---
+
 
 > [!quote|author] Final words of a condemned Runesmith
 > "To practice Dismagic is to force a square peg through a round hole using a sledgehammer made of paradox. It works, but it inevitably shatters the board."

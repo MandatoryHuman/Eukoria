@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Tralichuan Expanse
 title: The Tralichuan Expanse
-created: 2026-12-09T12:50:17.510Z
+created: 2027-01-01T14:43:25.145Z
 modified: 2026-10-07T09:41:17.599Z
 published: 2026-10-07T09:41:17.599Z
 tags:
@@ -19,6 +19,7 @@ population: 1.9 Million
 religions: "[[Vellora, Goddess of Sea and Storms]], [[Maelis, Goddess of Fertility and Harvest]], [[Bella, Goddess of War]]"
 ruler: "[[Empress Ranani the Unbroken]]"
 ---
+
 
 > [!info]+ Details
 > **Capital:** Tralicor

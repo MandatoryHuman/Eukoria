@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Meridia
 title: Meridia
-created: 2026-12-09T12:50:17.342Z
+created: 2027-01-01T14:43:25.070Z
 modified: 2026-10-07T10:53:43.251Z
 published: 2026-10-07T10:53:43.251Z
 tags:
@@ -19,6 +19,7 @@ population: 1.5 Million
 religions: "[[Lethos, God of Trickery]], [[Aureon, God of Commerce and Industry]], [[Amnis the Burdened, Goddess of Forgiveness]], [[Solon, God of Law]]"
 ruler: "[[High Arbiter Garadwen]]"
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/Meridia/Obolus/index.md|Obolus]]

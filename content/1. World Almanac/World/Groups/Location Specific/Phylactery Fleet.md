@@ -3,7 +3,7 @@ publish: true
 aliases:
   - phylactery fleet
 title: Phylactery Fleet
-created: 2026-12-09T12:50:17.289Z
+created: 2027-01-01T14:43:25.046Z
 modified: 2026-09-26T17:18:39.573Z
 published: 2026-09-26T17:18:39.573Z
 tags:
@@ -16,13 +16,14 @@ size_length: ""
 type: ""
 ---
 
+
 > [!info]+ Details
-> **Type:**
-> **Region:**
-> **Size/Length:**
-> **Climate:**
-> **Danger Level:**
-> **Known For:**
+> **Type:** 
+> **Region:** 
+> **Size/Length:** 
+> **Climate:** 
+> **Danger Level:** 
+> **Known For:** 
 
 (LANDSCAPE / MAP IMAGE)
 

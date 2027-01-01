@@ -4,7 +4,7 @@ aliases:
   - Solon
   - solon, god of law
 title: Solon, God of Law
-created: 2026-12-09T12:50:17.241Z
+created: 2027-01-01T14:43:25.013Z
 modified: 2026-09-26T17:18:39.538Z
 published: 2026-09-26T17:18:39.538Z
 tags:
@@ -33,6 +33,7 @@ religious_symbol: A locked book
 sacred_animal: Hound
 sacred_colours: Deep blue
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

@@ -4,7 +4,7 @@ aliases:
   - The Radiant Court of Gethis
   - Gethis
 title: The Radiant Court of Gethis
-created: 2026-12-09T12:50:17.469Z
+created: 2027-01-01T14:43:25.127Z
 modified: 2026-10-07T11:10:31.103Z
 published: 2026-10-07T11:10:31.103Z
 tags:
@@ -20,6 +20,7 @@ population: '"400,000"'
 religions: "[[Eidas, God Of Art]], [[Lethos, God of Trickery]], [[Jovanna, Goddess of the Hearth and Revelry]]"
 ruler: "[[Grand Duke Valerius the Blind]]"
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Radiant Court of Gethis/Prismathia.md|Prismathia]]

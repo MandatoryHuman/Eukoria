@@ -3,20 +3,24 @@ publish: true
 aliases:
   - the great hulk
 title: The Great Hulk
+created: 2027-01-01T14:43:25.134Z
+modified: 2026-10-03T19:22:03.156Z
+published: 2026-10-03T19:22:03.156Z
 tags:
   - "#Settlement"
 marker:
-demographics: 'Scrap-Barons, salvagers, inventors, goblins, orcs, automatons, and Fleshwarps'
-level: 'High'
-population: ''
-ruler: 'The Council of Iron'
-type: 'Capital City'
+demographics: Scrap-Barons, salvagers, inventors, goblins, orcs, automatons, and Fleshwarps
+level: High
+population: ""
+ruler: The Council of Iron
+type: Capital City
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital City
 > **Level:** High
-> **Population:**
+> **Population:** 
 > **Demographics:** Scrap-Barons, salvagers, inventors, goblins, orcs, automatons, and Fleshwarps
 > **Ruler:** The Council of Iron
 

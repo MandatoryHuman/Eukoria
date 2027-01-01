@@ -4,7 +4,7 @@ aliases:
   - The Federal Republic of Ilsyaneas
   - Ilsyaneas
 title: The Federal Republic of Ilsyaneas
-created: 2026-12-09T12:50:17.401Z
+created: 2027-01-01T14:43:25.095Z
 modified: 2026-10-03T19:22:03.122Z
 published: 2026-10-03T19:22:03.122Z
 tags:
@@ -20,6 +20,7 @@ population: 2.8 Million
 religions: Secular
 ruler: Elected Chancellor
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Federal Republic of Ilsyaneas/The Caldera Forum.md|The Caldera Forum]]

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Heretic's Wake
 title: Heretic's Wake
-created: 2026-12-09T12:50:17.324Z
+created: 2027-01-01T14:43:25.063Z
 modified: 2026-10-07T09:42:11.053Z
 published: 2026-10-07T09:42:11.053Z
 tags:
@@ -19,6 +19,7 @@ population: Unknown (Highly Transient)
 religions: "[[Lysia Bind-breaker, Goddess of Passion]], [[Aethelgard, God of Relics]], [[Aporia, God of Fate]]"
 ruler: A shifting council of the most powerful Pirate Captains
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/Heretic's Wake/Flotilla of the Unbound/index.md|The Flotilla of the Unbound]]

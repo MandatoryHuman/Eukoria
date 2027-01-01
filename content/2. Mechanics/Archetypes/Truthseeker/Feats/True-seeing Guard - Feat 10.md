@@ -3,7 +3,7 @@ publish: true
 aliases:
   - True-seeing Guard
 title: True-seeing Guard
-created: 2026-12-09T12:50:17.644Z
+created: 2027-01-01T14:43:25.215Z
 modified: 2026-09-26T17:18:39.743Z
 published: 2026-09-26T17:18:39.743Z
 tags:
@@ -12,6 +12,7 @@ tags:
 level: 10
 prerequisites: "[[Truthseeker Dedication - Feat 2|Truthseeker Dedication]]"
 ---
+
 
 > [!info]+ Details
 > **Prerequisites:** [[2. Mechanics/Archetypes/Truthseeker/Feats/Truthseeker Dedication - Feat 2.md|Truthseeker Dedication]]

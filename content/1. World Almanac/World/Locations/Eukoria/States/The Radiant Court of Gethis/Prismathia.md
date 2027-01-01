@@ -3,7 +3,7 @@ publish: true
 aliases:
   - prismathia
 title: Prismathia
-created: 2026-12-09T12:50:17.471Z
+created: 2027-01-01T14:43:25.128Z
 modified: 2026-10-07T11:10:31.093Z
 published: 2026-10-07T11:10:31.093Z
 tags:
@@ -14,6 +14,7 @@ population: '"150,000"'
 ruler: "[[Grand Duke Valerius the Blind]]"
 type: Capital City
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital City

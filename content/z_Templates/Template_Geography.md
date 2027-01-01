@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-12-09T12:50:17.901Z
+created: 2027-01-01T14:43:25.365Z
 modified: 2026-09-26T17:18:52.592Z
 published: 2026-09-26T17:18:52.592Z
 tags:
@@ -15,6 +15,7 @@ region: <% tp.system.prompt("Region?") %>
 size_length: <% tp.system.prompt("Size/Length?") %>
 type: <% tp.system.prompt("Geography Type? (e.g., Continent, Oceanic Channel)") %>
 ---
+
 
 > [!info]+ Details
 > **Type:** <% tp.system.prompt("Geography Type? (e.g., Continent, Oceanic Channel)") %>

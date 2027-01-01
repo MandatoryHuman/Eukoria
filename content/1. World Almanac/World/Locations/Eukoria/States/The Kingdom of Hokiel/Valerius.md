@@ -1,15 +1,20 @@
 ---
+publish: true
 aliases:
   - valerius
 title: Valerius
+created: 2027-01-01T14:43:25.122Z
+modified: 2026-10-03T19:22:03.150Z
+published: 2026-10-03T19:22:03.150Z
 tags:
   - Settlement
 demographics: Humans, Dwarves, Elves
 level: Major city
-population: "Unknown; capital of a nation of 1.1 million"
+population: Unknown; capital of a nation of 1.1 million
 ruler: King Oric the Resolute
 type: Capital City
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital City

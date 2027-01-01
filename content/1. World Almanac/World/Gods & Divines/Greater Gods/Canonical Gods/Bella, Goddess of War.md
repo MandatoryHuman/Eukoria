@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Bella
 title: Bella, Goddess of War
-created: 2026-12-09T12:50:17.216Z
+created: 2027-01-01T14:43:25.007Z
 modified: 2026-09-26T17:18:39.497Z
 published: 2026-09-26T17:18:39.497Z
 alternate_domains: "[Confidence](https://2e.aonprd.com/Domains.aspx?ID=67)"
@@ -30,6 +30,7 @@ religious_symbol: A golden shield bearing a lion symbol
 sacred_animal: Lion
 sacred_colours: Crimson and Gold
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

@@ -4,7 +4,7 @@ aliases:
   - Ontos
   - ontos, the presence
 title: Ontos, The Presence
-created: 2026-12-09T12:50:17.274Z
+created: 2027-01-01T14:43:25.039Z
 modified: 2026-09-26T17:18:39.566Z
 published: 2026-09-26T17:18:39.566Z
 tags:
@@ -34,37 +34,38 @@ sacred_animal: ""
 sacred_colours: ""
 ---
 
+
 > [!info]+ Details
-> **Category:**
-> **Aspects:**
-> **Edicts:**
-> **Anathema:**
-> **Areas of Concern:**
-> **Religious Symbol:**
-> **Sacred Animal:**
-> **Sacred Colours:**
-> **Pantheons/Covenants:**
+> **Category:** 
+> **Aspects:** 
+> **Edicts:** 
+> **Anathema:** 
+> **Areas of Concern:** 
+> **Religious Symbol:** 
+> **Sacred Animal:** 
+> **Sacred Colours:** 
+> **Pantheons/Covenants:** 
 
 ![[Assets/Gods/Symbols/Amnis Symbol.webp]]
 
 ## Devotee Benefits
 
 > [!info]+ Details
-> **Divine Attribute:**
-> **Divine Font:**
-> **Divine Sanctification:**
-> **Divine Skill:**
-> **Favoured Weapon:**
-> **Domains:**
-> **Alternate Domains:**
-> **Cleric Spells:**
+> **Divine Attribute:** 
+> **Divine Font:** 
+> **Divine Sanctification:** 
+> **Divine Skill:** 
+> **Favoured Weapon:** 
+> **Domains:** 
+> **Alternate Domains:** 
+> **Cleric Spells:** 
 
 ## [Divine Intercession](https://2e.aonprd.com/Rules.aspx?ID=804)
 
 > [!info]+ Details
-> **Minor Boon:**
-> **Moderate Boon:**
-> **Major Boon:**
-> **Minor Curse:**
-> **Moderate Curse:**
-> **Major Curse:**
+> **Minor Boon:** 
+> **Moderate Boon:** 
+> **Major Boon:** 
+> **Minor Curse:** 
+> **Moderate Curse:** 
+> **Major Curse:** 

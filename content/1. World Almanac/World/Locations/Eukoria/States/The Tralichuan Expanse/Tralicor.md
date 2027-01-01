@@ -3,7 +3,7 @@ publish: true
 aliases:
   - tralicor
 title: Tralicor
-created: 2026-12-09T12:50:17.514Z
+created: 2027-01-01T14:43:25.147Z
 modified: 2026-10-03T19:22:03.167Z
 published: 2026-10-03T19:22:03.167Z
 tags:
@@ -15,12 +15,13 @@ ruler: ""
 type: ""
 ---
 
+
 > [!info]+ Details
-> **Type:**
-> **Level:**
-> **Population:**
-> **Demographics:**
-> **Ruler:**
+> **Type:** 
+> **Level:** 
+> **Population:** 
+> **Demographics:** 
+> **Ruler:** 
 
 (COAT OF ARMS / EMBLEM IMAGE) (CITY MAP IMAGE)
 

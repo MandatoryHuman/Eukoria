@@ -4,7 +4,7 @@ aliases:
   - Maelis
   - maelis, goddess of fertility and harvest
 title: Maelis, Goddess of Fertility and Harvest
-created: 2026-12-09T12:50:17.224Z
+created: 2027-01-01T14:43:25.018Z
 modified: 2026-09-26T17:18:39.517Z
 published: 2026-09-26T17:18:39.517Z
 tags:
@@ -33,6 +33,7 @@ religious_symbol: Four stalks of wheat
 sacred_animal: Rabbit
 sacred_colours: Emerald Green and Gold
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

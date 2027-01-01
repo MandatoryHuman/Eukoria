@@ -4,7 +4,7 @@ aliases:
   - Jovanna
   - jovanna, goddess of the hearth and revelry
 title: Jovanna, Goddess of the Hearth and Revelry
-created: 2026-12-09T12:50:17.264Z
+created: 2027-01-01T14:43:25.033Z
 modified: 2026-10-07T11:11:26.802Z
 published: 2026-10-07T11:11:26.802Z
 tags:
@@ -34,6 +34,7 @@ sacred_animal: Boar
 sacred_colours: Crimson and Amber
 ---
 
+
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Lesser Gods/index|Lesser Gods]]
 > **Aspects:** Centre in Spirit
@@ -43,7 +44,7 @@ sacred_colours: Crimson and Amber
 > **Religious Symbol:** A roaring hearth fire inside an iron tankard
 > **Sacred Animal:** Boar
 > **Sacred Colours:** Crimson and Amber
-> **Pantheons/Covenants:**
+> **Pantheons/Covenants:** 
 
 Jovanna is a boisterous, warm-hearted goddess of the home fire and the tavern hall. She represents the joy that makes surviving in a harsh world worthwhile. Jovanna is prayed to when the harvest is brought in, when marriages are sealed, and when the winter is at its coldest.
 

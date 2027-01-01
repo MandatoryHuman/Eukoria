@@ -3,20 +3,24 @@ publish: true
 aliases:
   - the floating court
 title: The Floating Court
+created: 2027-01-01T14:43:25.094Z
+modified: 2026-10-07T09:41:17.598Z
+published: 2026-10-07T09:41:17.598Z
 tags:
   - "#Settlement"
 marker:
-demographics: 'Sailors, navigators, smugglers, aquatic ancestries, and merchants'
-level: 'High'
-population: ''
-ruler: 'The First Navigator and the Commodore Council'
-type: 'Capital City'
+demographics: Sailors, navigators, smugglers, aquatic ancestries, and merchants
+level: High
+population: ""
+ruler: The First Navigator and the Commodore Council
+type: Capital City
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital City
 > **Level:** High
-> **Population:**
+> **Population:** 
 > **Demographics:** Sailors, navigators, smugglers, aquatic ancestries, and merchants
 > **Ruler:** The First Navigator and the Commodore Council
 

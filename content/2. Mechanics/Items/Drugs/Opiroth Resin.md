@@ -4,13 +4,14 @@ aliases:
   - opiroth resin
   - Opiroth Resin
 title: Opiroth Resin
-created: 2026-12-09T12:50:17.671Z
+created: 2027-01-01T14:43:25.231Z
 modified: 2026-10-07T10:58:14.950Z
 published: 2026-10-07T10:58:14.950Z
 tags:
   - Item
   - Drug
 ---
+
 
 # Opiroth Resin - Item 4
 

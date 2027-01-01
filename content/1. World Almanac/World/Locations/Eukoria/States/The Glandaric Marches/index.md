@@ -4,7 +4,7 @@ aliases:
   - The Glandaric Marches
   - Glandaria
 title: The Glandaric Marches
-created: 2026-12-09T12:50:17.434Z
+created: 2027-01-01T14:43:25.111Z
 modified: 2026-10-07T09:41:57.731Z
 published: 2026-10-07T09:41:57.731Z
 tags:
@@ -20,6 +20,7 @@ population: '"750,000"'
 religions: "[[Bella, Goddess of War]], [[Lysia Bind-breaker, Goddess of Passion]]"
 ruler: The Marchwarden Council
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Glandaric Marches/Fort Glandar.md|Fort Glandar]]

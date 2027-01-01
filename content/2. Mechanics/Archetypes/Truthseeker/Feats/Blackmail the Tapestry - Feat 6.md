@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Blackmail the Tapestry
 title: Blackmail the Tapestry
-created: 2026-12-09T12:50:17.608Z
+created: 2027-01-01T14:43:25.190Z
 modified: 2026-09-26T17:18:39.724Z
 published: 2026-09-26T17:18:39.724Z
 tags:
@@ -12,6 +12,7 @@ tags:
 level: 6
 prerequisites: "[[Truthseeker Dedication - Feat 2|Truthseeker Dedication]], Expert in Intimidation"
 ---
+
 
 > [!info]+ Details
 > **Prerequisites:** [[Truthseeker Dedication - Feat 2|Truthseeker Dedication]], Expert in Intimidation

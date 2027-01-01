@@ -4,7 +4,7 @@ aliases:
   - Kurnos
   - kurnos, god of nature
 title: Kurnos, God of Nature
-created: 2026-12-09T12:50:17.240Z
+created: 2027-01-01T14:43:25.012Z
 modified: 2026-09-26T17:18:39.536Z
 published: 2026-09-26T17:18:39.536Z
 tags:
@@ -33,6 +33,7 @@ religious_symbol: An animal skull on a bed of wildflowers
 sacred_animal: Bear
 sacred_colours: Green and Brown
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

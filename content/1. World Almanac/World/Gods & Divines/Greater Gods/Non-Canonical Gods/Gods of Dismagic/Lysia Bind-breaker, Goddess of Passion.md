@@ -5,7 +5,7 @@ aliases:
   - Lysia Bind-breaker
   - Goddess of Passion
 title: Lysia Bind-breaker, Goddess of Passion
-created: 2026-12-09T12:50:17.256Z
+created: 2027-01-01T14:43:25.027Z
 modified: 2026-09-26T17:18:39.547Z
 published: 2026-09-26T17:18:39.547Z
 tags:
@@ -34,6 +34,7 @@ religious_symbol: A heart wrapped in iron chains
 sacred_animal: Chameleon
 sacred_colours: Vibrant Magenta and Crimson
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]
@@ -77,7 +78,7 @@ Lysia blesses those who break the chains of oppression, embrace their true emoti
 > [!info]+ Details
 > **Minor Boon:** Lysia's passion emboldens your flesh. You gain a +1 status bonus to saving throws against emotion effects, and when you are targeted by an emotion effect, you gain 5 temporary Hit Points.
 > **Moderate Boon:** You can force the intellect of your mind directly onto your biology. Once per day, you can cast Enlarge or Shrink on yourself as an innate Occult spell, altering your flesh to suit your needs.
-> **Major Boon:**
+> **Major Boon:** 
 > **Minor Curse:** Your body uncontrollably broadcasts your inner mind. You take a permanent -2 status penalty to Deception checks, and your skin visibly flushes, pales, or breaks out in hives depending on your emotional state.
 > **Moderate Curse:** The friction of your Life and Mind violently clashes. As long as you have the Frightened condition, you also gain the Enfeebled condition of the same value, as your fear saps your physical biology.
 > **Major Curse:** Lysia turns your flesh into a prison of maddening mutations. You permanently gain weakness 5 to mental damage, and anytime you roll a critical failure on an attack roll or skill check, a random appendage temporarily mutates into useless, pulsing flesh, rendering you Clumsy 2 for 1 minute.

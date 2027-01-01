@@ -3,13 +3,14 @@ publish: true
 aliases:
   - basic anchor - item 1
 title: Basic Anchor - Item 1
-created: 2026-12-09T12:50:17.665Z
+created: 2027-01-01T14:43:25.228Z
 modified: 2026-09-21T23:19:18.799Z
 published: 2026-09-21T23:19:18.799Z
 tags:
   - Item
   - Anchor
 ---
+
 
 **Consumable, Magical, Anchor, Fortune**
 **Price** 3gp

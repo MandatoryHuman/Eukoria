@@ -4,7 +4,7 @@ aliases:
   - Vellora
   - vellora, goddess of sea and storms
 title: Vellora, Goddess of Sea and Storms
-created: 2026-12-09T12:50:17.228Z
+created: 2027-01-01T14:43:25.020Z
 modified: 2026-09-26T17:18:39.523Z
 published: 2026-09-26T17:18:39.523Z
 tags:
@@ -33,6 +33,7 @@ religious_symbol: A crashing wave
 sacred_animal: Albatross
 sacred_colours: Deep Blue and Seafoam Green
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

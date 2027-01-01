@@ -4,7 +4,7 @@ aliases:
   - Opiroth
   - The Vales of Opiroth
 title: The Vales of Opiroth
-created: 2026-12-09T12:50:17.519Z
+created: 2027-01-01T14:43:25.149Z
 modified: 2026-10-07T10:54:55.938Z
 published: 2026-10-07T10:54:55.938Z
 tags:
@@ -20,6 +20,7 @@ population: 120,000
 religions: "[[Oclera, God of Knowledge]], [[Lysia Bind-breaker, Goddess of Passion|Lysia Bind-breaker]]"
 ruler: Grand Synthesist Morvane
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Vales of Opiroth/The Alabaster Terrace.md|The Alabaster Terrace]]

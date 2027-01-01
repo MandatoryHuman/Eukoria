@@ -4,7 +4,7 @@ aliases:
   - Venaria
   - venaria, goddess of the hunt
 title: Venaria, Goddess of The Hunt
-created: 2026-12-09T12:50:17.267Z
+created: 2027-01-01T14:43:25.035Z
 modified: 2026-10-07T11:14:06.150Z
 published: 2026-10-07T11:14:06.150Z
 tags:
@@ -34,6 +34,7 @@ sacred_animal: Wolf
 sacred_colours: Green and Blood Red
 ---
 
+
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Lesser Gods/index|Lesser Gods]]
 > **Aspects:** Centre in Life
@@ -43,7 +44,7 @@ sacred_colours: Green and Blood Red
 > **Religious Symbol:** A longbow crafted from bleached bone and antler
 > **Sacred Animal:** Wolf
 > **Sacred Colours:** Green and Blood Red
-> **Pantheons/Covenants:**
+> **Pantheons/Covenants:** 
 
 Venaria is an ancient, primal goddess of predator and prey. Represented as a towering woman clad in animal pelts with eyes like a hunting hawk, Venaria holds sway over the deep wilderness of [[1. World Almanac/World/Locations/Eukoria/index|Eukoria]]. She teaches that survival requires taking life, but that this cycle must be respected and never abused.
 

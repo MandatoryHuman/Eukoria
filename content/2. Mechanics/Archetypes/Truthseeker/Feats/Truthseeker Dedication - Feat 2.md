@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Truthseeker Dedication
 title: Truthseeker Dedication
-created: 2026-12-09T12:50:17.648Z
+created: 2027-01-01T14:43:25.217Z
 modified: 2026-09-26T17:18:39.746Z
 published: 2026-09-26T17:18:39.746Z
 tags:
@@ -12,6 +12,7 @@ tags:
 level: 2
 prerequisites: Trained in Nature, Occultism, or Religion
 ---
+
 
 > [!info]+ Details
 > **Prerequisites:** Trained in Nature, Occultism, or Religion

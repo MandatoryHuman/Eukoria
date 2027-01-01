@@ -4,7 +4,7 @@ aliases:
   - Syla
   - syla, goddess of records
 title: Syla, Goddess of Records
-created: 2026-12-09T12:50:17.204Z
+created: 2027-01-01T14:43:25.003Z
 modified: 2026-10-07T10:54:55.943Z
 published: 2026-10-07T10:54:55.943Z
 enemy:
@@ -27,6 +27,7 @@ religious_symbol: An unfurled scroll
 sacred_animal: Tortoise
 sacred_colours: Parchment Yellow and Ash Gray
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index|Greater Gods]] (Deceased)

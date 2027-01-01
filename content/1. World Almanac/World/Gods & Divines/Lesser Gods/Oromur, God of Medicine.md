@@ -4,7 +4,7 @@ aliases:
   - Oromur
   - oromur, god of medicine
 title: Oromur, God of Medicine
-created: 2026-12-09T12:50:17.265Z
+created: 2027-01-01T14:43:25.034Z
 modified: 2026-10-07T11:12:50.237Z
 published: 2026-10-07T11:12:50.237Z
 tags:
@@ -34,6 +34,7 @@ sacred_animal: Dove
 sacred_colours: White and Herbal Green
 ---
 
+
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Lesser Gods/index|Lesser Gods]]
 > **Aspects:** Centre in Mind
@@ -43,7 +44,7 @@ sacred_colours: White and Herbal Green
 > **Religious Symbol:** A needle and silver thread
 > **Sacred Animal:** Dove
 > **Sacred Colours:** White and Herbal Green
-> **Pantheons/Covenants:**
+> **Pantheons/Covenants:** 
 
 Oromur, is the benevolent guardian of the sick, the injured, and the dying. Typically met in the form of a well dressed and groomed man drenched in perfumed oils, Oromur provides comfort where there is suffering. They do not view death as an enemy, but rather see unnecessary suffering as the true evil of the world.
 

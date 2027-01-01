@@ -4,7 +4,7 @@ aliases:
   - Xerith
   - xerith, god of erosion
 title: Xerith, God of Erosion
-created: 2026-12-09T12:50:17.229Z
+created: 2027-01-01T14:43:25.021Z
 modified: 2026-09-26T17:18:39.526Z
 published: 2026-09-26T17:18:39.526Z
 alternate_domains: "[Time](https://2e.aonprd.com/Domains.aspx?ID=121)"
@@ -31,6 +31,7 @@ religious_symbol: A pile of ash and dust
 sacred_animal: Scarab Beetle
 sacred_colours: Rust Red and Ash Grey
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

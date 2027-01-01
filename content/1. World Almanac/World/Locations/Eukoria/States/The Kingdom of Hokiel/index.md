@@ -1,7 +1,7 @@
 ---
 publish: true
 title: The Kingdom of Hokiel
-created: 2026-12-09T12:50:17.454Z
+created: 2027-01-01T14:43:25.121Z
 modified: 2026-10-07T09:43:23.601Z
 published: 2026-10-07T09:43:23.601Z
 tags:
@@ -19,6 +19,7 @@ population: 1.1 Million
 religions: "[[Bella, Goddess of War]], [[Amnis the Burdened, Goddess of Forgiveness]]"
 ruler: King Oric the Resolute
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Kingdom of Hokiel/Valerius.md|Valerius]]

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Obolus
 title: Obolus
-created: 2026-12-09T12:50:17.350Z
+created: 2027-01-01T14:43:25.071Z
 modified: 2026-10-07T09:42:40.706Z
 published: 2026-10-07T09:42:40.706Z
 tags:
@@ -16,6 +16,7 @@ population: '"800,000"'
 ruler: "[[High Arbiter Garadwen]]"
 type: Capital
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital

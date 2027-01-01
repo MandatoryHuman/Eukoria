@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-12-09T12:50:17.899Z
+created: 2027-01-01T14:43:25.365Z
 modified: 2026-09-26T17:18:52.591Z
 published: 2026-09-26T17:18:52.591Z
 allies: <% tp.system.prompt("Allies?") %>
@@ -13,6 +13,7 @@ leader: <% tp.system.prompt("Leader?") %>
 region_influence: <% tp.system.prompt("Region/Influence?") %>
 type: <% tp.system.prompt("Faction Type?") %>
 ---
+
 
 > [!info]+ Details
 > **Type:** <% tp.system.prompt("Faction Type?") %>

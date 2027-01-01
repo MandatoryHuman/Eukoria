@@ -1,7 +1,11 @@
 ---
+publish: true
 aliases:
   - the argent marches
 title: The Argent Marches
+created: 2027-01-01T14:43:25.121Z
+modified: 2026-10-03T19:22:27.801Z
+published: 2026-10-03T19:22:27.801Z
 tags:
   - Geography
 climate: Temperate, with harsh winters
@@ -11,6 +15,7 @@ region: Western Hokiel, bordering Oremourn
 size_length: Unknown
 type: Borderland March
 ---
+
 
 > [!info]+ Details
 > **Type:** Borderland March

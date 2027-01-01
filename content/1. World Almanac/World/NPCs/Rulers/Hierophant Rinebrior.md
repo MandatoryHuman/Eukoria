@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Rinebrior
 title: Hierophant Rinebrior
-created: 2026-12-09T12:50:17.561Z
+created: 2027-01-01T14:43:25.174Z
 modified: 2026-09-26T17:18:39.706Z
 published: 2026-09-26T17:18:39.706Z
 tags:
@@ -19,16 +19,17 @@ role: ""
 status: ""
 ---
 
+
 > [!info]+ Details
-> **Pronouns:**
-> **Ancestry:**
-> **Background:**
-> **Class/Profession:**
-> **Level:**
-> **Location:**
-> **Faction:**
-> **Role:**
-> **Status:**
+> **Pronouns:** 
+> **Ancestry:** 
+> **Background:** 
+> **Class/Profession:** 
+> **Level:** 
+> **Location:** 
+> **Faction:** 
+> **Role:** 
+> **Status:** 
 
 (IMAGE)
 

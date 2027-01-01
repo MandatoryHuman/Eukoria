@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Environmental Resonance
 title: Environmental Resonance
-created: 2026-12-09T12:50:17.616Z
+created: 2027-01-01T14:43:25.197Z
 modified: 2026-09-26T17:18:39.729Z
 published: 2026-09-26T17:18:39.729Z
 tags:
@@ -12,6 +12,7 @@ tags:
 level: 8
 prerequisites: "[[Truthseeker Dedication - Feat 2|Truthseeker Dedication]], Verdant Path"
 ---
+
 
 > [!info]+ Details
 > **Prerequisites:** [[Truthseeker Dedication - Feat 2|Truthseeker Dedication]], Verdant Path

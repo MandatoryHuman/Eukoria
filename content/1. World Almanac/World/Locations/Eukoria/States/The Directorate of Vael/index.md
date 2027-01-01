@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Directorate of Vael
 title: The Directorate of Vael
-created: 2026-12-09T12:50:17.386Z
+created: 2027-01-01T14:43:25.089Z
 modified: 2026-10-07T09:41:57.732Z
 published: 2026-10-07T09:41:57.732Z
 tags:
@@ -19,6 +19,7 @@ religions: "[[Solon, God of Law]], [[Oclera, God of Knowledge]]"
 major_exports: Information, Arcane/Occult Wards, Legal/Magical Treatises
 major_imports: Raw materials, Historical Texts, Paper
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Directorate of Vael/Axiom's Hold.md|Axiom's Hold]]

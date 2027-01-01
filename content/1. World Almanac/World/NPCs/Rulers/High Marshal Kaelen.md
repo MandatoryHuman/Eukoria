@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Kaelen
 title: High Marshal Kaelen
-created: 2026-12-09T12:50:17.567Z
+created: 2027-01-01T14:43:25.177Z
 modified: 2026-09-26T17:18:39.712Z
 published: 2026-09-26T17:18:39.712Z
 tags:
@@ -18,6 +18,7 @@ pronouns: He/Him
 role: Supreme Military Commander
 status: Alive
 ---
+
 
 > [!info]+ Details
 > **Pronouns:** He/Him

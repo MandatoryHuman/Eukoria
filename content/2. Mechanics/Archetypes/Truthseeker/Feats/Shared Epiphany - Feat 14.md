@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Shared Epiphany
 title: Shared Epiphany
-created: 2026-12-09T12:50:17.641Z
+created: 2027-01-01T14:43:25.212Z
 modified: 2026-09-26T17:18:39.741Z
 published: 2026-09-26T17:18:39.741Z
 tags:
@@ -12,6 +12,7 @@ tags:
 level: 14
 prerequisites: "[[Truthseeker Dedication - Feat 2|Truthseeker Dedication]]"
 ---
+
 
 > [!info]+ Details
 > **Prerequisites:** [[2. Mechanics/Archetypes/Truthseeker/Feats/Truthseeker Dedication - Feat 2.md|Truthseeker Dedication]]

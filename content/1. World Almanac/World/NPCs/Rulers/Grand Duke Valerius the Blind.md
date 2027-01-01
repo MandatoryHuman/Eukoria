@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Valerius
 title: Grand Duke Valerius the Blind
-created: 2026-12-09T12:50:17.560Z
+created: 2027-01-01T14:43:25.173Z
 modified: 2026-09-26T17:18:39.703Z
 published: 2026-09-26T17:18:39.703Z
 tags:
@@ -19,16 +19,17 @@ role: ""
 status: ""
 ---
 
+
 > [!info]+ Details
-> **Pronouns:**
-> **Ancestry:**
-> **Background:**
-> **Class/Profession:**
-> **Level:**
-> **Location:**
-> **Faction:**
-> **Role:**
-> **Status:**
+> **Pronouns:** 
+> **Ancestry:** 
+> **Background:** 
+> **Class/Profession:** 
+> **Level:** 
+> **Location:** 
+> **Faction:** 
+> **Role:** 
+> **Status:** 
 
 (IMAGE)
 

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Caldera Forum
 title: The Caldera Forum
-created: 2026-12-09T12:50:17.403Z
+created: 2027-01-01T14:43:25.097Z
 modified: 2026-10-03T19:22:03.122Z
 published: 2026-10-03T19:22:03.122Z
 tags:
@@ -15,12 +15,13 @@ ruler: ""
 type: ""
 ---
 
+
 > [!info]+ Details
-> **Type:**
-> **Level:**
-> **Population:**
-> **Demographics:**
-> **Ruler:**
+> **Type:** 
+> **Level:** 
+> **Population:** 
+> **Demographics:** 
+> **Ruler:** 
 
 (COAT OF ARMS / EMBLEM IMAGE) (CITY MAP IMAGE)
 

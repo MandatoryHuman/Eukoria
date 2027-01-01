@@ -4,10 +4,11 @@ aliases:
   - timeline of nations
 title: Timeline of Nations
 description: The War of Laws ended in 0 AW. Earlier dates are BW; later dates are AW.
-created: 2026-12-09T12:50:17.191Z
+created: 2027-01-01T14:43:24.998Z
 modified: 2026-10-07T09:42:11.062Z
 published: 2026-10-07T09:42:11.062Z
 ---
+
 
 ```time-timeline-cal
 title: Timeline of Nations

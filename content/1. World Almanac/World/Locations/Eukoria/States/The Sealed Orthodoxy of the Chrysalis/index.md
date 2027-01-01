@@ -4,7 +4,7 @@ aliases:
   - the sealed orthodoxy of the chrysalis
   - The Chrysalis
 title: The Sealed Orthodoxy of the Chrysalis
-created: 2026-12-09T12:50:17.499Z
+created: 2027-01-01T14:43:25.141Z
 modified: 2026-10-07T09:41:17.590Z
 published: 2026-10-07T09:41:17.590Z
 tags:
@@ -20,6 +20,7 @@ population: Approx. 2.2 Million
 religions: Strict Adherence to the [[1. World Almanac/World/Gods & Divines/Greater Gods/Canonical Gods/index|Canonical Gods]]
 ruler: Grand Hierophant Odanis
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Sealed Orthodoxy of the Chrysalis/Aegis-Gath.md|Aegis-Gath]]

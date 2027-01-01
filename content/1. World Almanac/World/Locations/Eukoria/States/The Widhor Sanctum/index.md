@@ -4,7 +4,7 @@ aliases:
   - The Widhor Sanctum
   - Widhor
 title: The Widhor Sanctum
-created: 2026-12-09T12:50:17.528Z
+created: 2027-01-01T14:43:25.153Z
 modified: 2026-10-07T09:42:48.238Z
 published: 2026-10-07T09:42:48.238Z
 tags:
@@ -20,6 +20,7 @@ population: '"150,000"'
 religions: "[[Lysia Bind-breaker, Goddess of Passion]]"
 ruler: The Chorus of Voices
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Widhor Sanctum/Heartbloom.md|Heartbloom]]

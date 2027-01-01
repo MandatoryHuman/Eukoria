@@ -4,10 +4,11 @@ aliases:
   - Gods & Divines
   - Gods
 title: Gods & Divines
-created: 2026-12-09T12:50:17.200Z
+created: 2027-01-01T14:43:25.031Z
 modified: 2026-10-07T09:41:41.492Z
 published: 2026-10-07T09:41:41.492Z
 ---
+
 
 The theology of [[1. World Almanac/World/Locations/Eukoria/index|Eukoria]] is inextricably linked to the mechanics of reality itself. The divine hierarchy is based on the exact cosmic geometry of the four [[Fundamental Essences]] (Life, Spirit, Mind, Matter) and the two [[Basic Essences]] (Presence, Absence). The Gods are separated into strict categories depending on how their underlying essences interact, align, or clash.
 

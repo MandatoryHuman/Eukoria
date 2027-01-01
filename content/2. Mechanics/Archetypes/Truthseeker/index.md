@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Truthseeker
 title: Truthseeker
-created: 2026-12-09T12:50:17.600Z
+created: 2027-01-01T14:43:25.223Z
 modified: 2026-09-21T23:19:18.797Z
 published: 2026-09-21T23:19:18.797Z
 tags:
   - "#Archetype"
 ---
+
 
 You have learned to read the metaphysical tapestry of reality. Whether guided by the absolute judgment of the gods, the primal heartbeat of the world, or the unseen whispers of spirits, you pull hidden truths from the very souls of your foes to exploit in battle.
 

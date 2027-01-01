@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Non-Canonical Gods
 title: Non-Canonical Gods
-created: 2026-12-09T12:50:17.249Z
+created: 2027-01-01T14:43:25.030Z
 modified: 2026-09-30T15:05:09.237Z
 published: 2026-09-30T15:05:09.237Z
 tags:
   - Lore
 ---
+
 
 > [!quote|Author] Exiled Arcanist's Journal
 > "The church calls them heretics. Fools. They are not heretics; they are simply the friction of non-adjacent realities grinding against one another. They are the sudden spark in the dark - dangerous, yes, but brilliantly powerful."

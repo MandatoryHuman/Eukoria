@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Wave-Breakers
 title: The Wave-Breakers
-created: 2026-12-09T12:50:17.512Z
+created: 2027-01-01T14:43:25.146Z
 modified: 2026-10-03T19:23:54.036Z
 published: 2026-10-03T19:23:54.036Z
 allies: ""
@@ -14,13 +14,14 @@ region_influence: ""
 type: ""
 ---
 
+
 > [!info]+ Details
-> **Type:**
-> **Leader:**
-> **Headquarters:**
-> **Region/Influence:**
-> **Allies:**
-> **Enemies:**
+> **Type:** 
+> **Leader:** 
+> **Headquarters:** 
+> **Region/Influence:** 
+> **Allies:** 
+> **Enemies:** 
 
 (FACTION EMBLEM / BANNER IMAGE)
 

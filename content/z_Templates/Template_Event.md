@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-12-09T12:50:17.898Z
+created: 2027-01-01T14:43:25.364Z
 modified: 2026-09-26T17:18:52.589Z
 published: 2026-09-26T17:18:52.589Z
 tags:
@@ -13,6 +13,7 @@ key_figures: <% tp.system.prompt("Key Figures?") %>
 location: <% tp.system.prompt("Location?") %>
 type: <% tp.system.prompt("Event Type? (e.g., Divine War, State Formation)") %>
 ---
+
 
 > [!info]+ Details
 > **Type:** <% tp.system.prompt("Event Type? (e.g., Divine War, State Formation)") %>

@@ -15,6 +15,7 @@ type: Industrial Revolution & Political Uprising
 date: 58 AW
 ---
 
+
 > [!info]+ Details
 > **Type:** Industrial Revolution & Political Uprising
 > **Location:** Mount Solace, [[1. World Almanac/World/Locations/Eukoria/States/The Federal Republic of Ilsyaneas/index|The Federal Republic of Ilsyaneas]]

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Silent City of Jhal
 title: The Silent City of Jhal
-created: 2026-12-09T12:50:17.441Z
+created: 2027-01-01T14:43:25.115Z
 modified: 2026-10-03T19:22:03.144Z
 published: 2026-10-03T19:22:03.144Z
 tags:
@@ -14,6 +14,7 @@ population: 50,000, plus 300,000 mindless undead
 ruler: "[[The Undying Sovereign]]"
 type: Capital City
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital City

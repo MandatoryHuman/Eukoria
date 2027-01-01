@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-12-09T12:50:17.893Z
+created: 2027-01-01T14:43:25.360Z
 modified: 2026-09-26T17:31:17.447Z
 published: 2026-09-26T17:31:17.447Z
 tags:
@@ -13,10 +13,11 @@ official_rules: <% tp.system.prompt("Official PF2e rules link or source?") %>
 rarity: <% tp.system.suggester(["Common", "Uncommon", "Rare", "Unique"], ["Common", "Uncommon", "Rare", "Unique"]) %>
 ---
 
+
 > [!info]+ Details
 > **Official Rules:** <% tp.system.prompt("Official PF2e rules link or source?") %>
 > **Ancestry Type:** <% tp.system.prompt("Ancestry type or category?") %>
-> **Rarity:** <% tp.system.suggester(\["Common", "Uncommon", "Rare", "Unique"], \["Common", "Uncommon", "Rare", "Unique"]) %>
+> **Rarity:** <% tp.system.suggester(["Common", "Uncommon", "Rare", "Unique"], ["Common", "Uncommon", "Rare", "Unique"]) %>
 
 ![[Assets/Ancestries/<% tp.file.title %>.webp|400]]
 

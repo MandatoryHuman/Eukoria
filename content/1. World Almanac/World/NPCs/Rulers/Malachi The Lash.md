@@ -3,7 +3,7 @@ publish: true
 aliases:
   - malachi the lash
 title: Malachi The Lash
-created: 2026-12-09T12:50:17.569Z
+created: 2027-01-01T14:43:25.178Z
 modified: 2026-09-26T17:18:39.713Z
 published: 2026-09-26T17:18:39.713Z
 tags:
@@ -18,6 +18,7 @@ pronouns: He/Him
 role: Pirate King
 status: Deceased
 ---
+
 
 > [!info]+ Details
 > **Pronouns:** He/Him

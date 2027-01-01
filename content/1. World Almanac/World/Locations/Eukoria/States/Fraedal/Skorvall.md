@@ -3,7 +3,7 @@ publish: true
 aliases:
   - skorvall
 title: Skorvall
-created: 2026-12-09T12:50:17.319Z
+created: 2027-01-01T14:43:25.057Z
 modified: 2026-10-07T09:41:17.564Z
 published: 2026-10-07T09:41:17.564Z
 tags:
@@ -16,10 +16,11 @@ ruler: The warlords of the High Seat
 type: Capital City
 ---
 
+
 > [!info]+ Details
 > **Type:** Capital City
 > **Level:** High
-> **Population:**
+> **Population:** 
 > **Demographics:** Humans, thick-furred beastkin, orcs, warlords, and orthodox clerics
 > **Ruler:** The warlords of the High Seat
 

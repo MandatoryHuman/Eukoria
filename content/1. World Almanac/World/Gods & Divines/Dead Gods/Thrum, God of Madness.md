@@ -4,7 +4,7 @@ aliases:
   - Thrum
   - thrum, god of madness
 title: Thrum, God of Madness
-created: 2026-12-09T12:50:17.207Z
+created: 2027-01-01T14:43:25.004Z
 modified: 2026-09-26T17:18:39.494Z
 published: 2026-09-26T17:18:39.494Z
 alternate_domains: "[Secrecy](https://2e.aonprd.com/Domains.aspx?ID=91)"
@@ -25,6 +25,7 @@ religious_symbol: A shattered mirror reflecting a pitch-black void
 sacred_animal: Moth
 sacred_colours: Deep Purple and Void Black
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index|Greater Gods]] (Deceased)

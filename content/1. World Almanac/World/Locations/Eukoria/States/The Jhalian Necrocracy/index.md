@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Jhalian Necrocracy
 title: The Jhalian Necrocracy
-created: 2026-12-09T12:50:17.439Z
+created: 2027-01-01T14:43:25.114Z
 modified: 2026-10-07T10:53:34.329Z
 published: 2026-10-07T10:53:34.329Z
 tags:
@@ -19,6 +19,7 @@ population: 400,000 plus, 1.2 Million mindless undead
 religions: "[[Cavera, Goddess of Death]], [[Aethelgard, God of Relics]]"
 ruler: "[[The Undying Sovereign]]"
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Jhalian Necrocracy/The Silent City of Jhal.md|The Silent City of Jhal]]

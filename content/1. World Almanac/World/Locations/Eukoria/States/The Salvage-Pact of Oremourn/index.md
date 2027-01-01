@@ -5,7 +5,7 @@ aliases:
   - Oremourn
   - The Scrap-Baronies
 title: The Salvage-Pact of Oremourn
-created: 2026-12-09T12:50:17.483Z
+created: 2027-01-01T14:43:25.133Z
 modified: 2026-10-07T10:55:59.388Z
 published: 2026-10-07T10:55:59.388Z
 tags:
@@ -21,6 +21,7 @@ population: Approx. 600,000
 religions: Cults of [[Aethelgard, God of Relics]], various localised machine-spirits
 ruler: The Council of Iron
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Salvage-Pact of Oremourn/The Great Hulk.md|The Great Hulk]]

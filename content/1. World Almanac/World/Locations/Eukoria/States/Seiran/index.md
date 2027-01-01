@@ -1,7 +1,7 @@
 ---
 publish: true
 title: Seiran
-created: 2026-12-09T12:50:17.365Z
+created: 2027-01-01T14:43:25.079Z
 modified: 2026-10-07T11:05:02.590Z
 published: 2026-10-07T11:05:02.590Z
 tags:
@@ -20,16 +20,17 @@ religions: "[[Amnis the Burdened, Goddess of Forgiveness]]"
 ruler: The shogunate's prefectural authorities and spirit-mediums
 ---
 
+
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/Seiran/Kyouten.md|Kyouten]]
 > **Government:** Spirit-bound shogunate ruled by prefectural magistrates, onmyoji, and warships
 > **Ruler:** The shogunate's prefectural authorities and spirit-mediums
-> **Population:**
+> **Population:** 
 > **Demographics:** Mist-shrouded coastal clans, spirit-mediums, and shogunal officials
-> **Languages:**
+> **Languages:** 
 > **Religions:** [[1. World Almanac/World/Gods & Divines/Greater Gods/Canonical Gods/Gods of Magic/Amnis the Burdened, Goddess of Forgiveness.md|Amnis the Burdened, Goddess of Forgiveness]]
 > **Major Exports:** Warded talismans, spirit-binding craft, and naval intelligence
-> **Major Imports:**
+> **Major Imports:** 
 
 ![[Assets/Locations/Symbols/Seiran_Symbol.svg|300]]
 

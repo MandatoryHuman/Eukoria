@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Elderheart
 title: Elderheart
-created: 2026-12-09T12:50:17.414Z
+created: 2027-01-01T14:43:25.099Z
 modified: 2026-10-07T09:43:23.595Z
 published: 2026-10-07T09:43:23.595Z
 tags:
@@ -14,6 +14,7 @@ population: '"250,000"'
 ruler: "[[Hierophant Rinebrior]]"
 type: Capital City
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital City

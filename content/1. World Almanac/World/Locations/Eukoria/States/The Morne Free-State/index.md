@@ -1,7 +1,7 @@
 ---
 publish: true
 title: The Morne Free-State
-created: 2026-12-09T12:50:17.464Z
+created: 2027-01-01T14:43:25.125Z
 modified: 2026-10-07T10:54:55.936Z
 published: 2026-10-07T10:54:55.936Z
 tags:
@@ -20,13 +20,14 @@ religions: The balancing of life energies and the sanctity of healing
 ruler: The syndicate councils and senior monastic orders
 ---
 
+
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Morne Free-State/Alkahest.md|Alkahest]]
 > **Government:** Coalition of alchemical syndicates, medical orders, and merchant guilds
 > **Ruler:** The syndicate councils and senior monastic orders
-> **Population:**
+> **Population:** 
 > **Demographics:** Alchemical syndicates, monastic physicians, merchants, and jungle communities
-> **Languages:**
+> **Languages:** 
 > **Religions:** The balancing of life energies and the sanctity of healing
 > **Major Exports:** Internal alchemy, longevity elixirs, restorative tonics, and medicinal craft
 > **Major Imports:** Rare reagents, exotic herbs, and volatile ingredients

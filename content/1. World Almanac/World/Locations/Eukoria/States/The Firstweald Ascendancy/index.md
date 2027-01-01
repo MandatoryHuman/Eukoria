@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Firstweald Ascendancy
 title: The Firstweald Ascendancy
-created: 2026-12-09T12:50:17.408Z
+created: 2027-01-01T14:43:25.108Z
 modified: 2026-10-07T10:54:55.934Z
 published: 2026-10-07T10:54:55.934Z
 tags:
@@ -19,6 +19,7 @@ population: '"900,000"'
 religions: "[[Kurnos, God of Nature]], [[Maelis, Goddess of Fertility and Harvest]]"
 ruler: "[[Hierophant Rinebrior]]"
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Firstweald Ascendancy/Elderheart/index.md|Elderheart]]

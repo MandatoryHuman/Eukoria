@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Project Mind
 title: Project Mind
-created: 2026-12-09T12:50:17.633Z
+created: 2027-01-01T14:43:25.207Z
 modified: 2026-09-26T17:18:39.737Z
 published: 2026-09-26T17:18:39.737Z
 tags:
@@ -12,6 +12,7 @@ tags:
 level: 14
 prerequisites: "[[Truthseeker Dedication - Feat 2|Truthseeker Dedication]], Esoteric Path"
 ---
+
 
 > [!info]+ Details
 > **Prerequisites:** [[Truthseeker Dedication - Feat 2|Truthseeker Dedication]], Esoteric Path

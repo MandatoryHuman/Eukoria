@@ -3,13 +3,17 @@ publish: true
 aliases:
   - the panopticon council
 title: The Panopticon Council
-allies: 'The Directorate of Vael'
-enemies: 'Dismagic states and political rivals'
-headquarters: 'Axiom''s Hold'
-leader: 'The senior clerics and Occult mages of Vael'
-region_influence: 'The Directorate of Vael'
-type: 'Governing Council'
+created: 2027-01-01T14:43:25.091Z
+modified: 2026-10-03T19:22:03.120Z
+published: 2026-10-03T19:22:03.120Z
+allies: The Directorate of Vael
+enemies: Dismagic states and political rivals
+headquarters: Axiom's Hold
+leader: The senior clerics and Occult mages of Vael
+region_influence: The Directorate of Vael
+type: Governing Council
 ---
+
 
 > [!info]+ Details
 > **Type:** Governing Council

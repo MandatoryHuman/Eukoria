@@ -3,7 +3,7 @@ publish: true
 aliases:
   - kyouten
 title: Kyouten
-created: 2026-12-09T12:50:17.367Z
+created: 2027-01-01T14:43:25.080Z
 modified: 2026-10-07T11:04:35.755Z
 published: 2026-10-07T11:04:35.755Z
 tags:
@@ -16,10 +16,11 @@ ruler: The shogunate
 type: Capital City
 ---
 
+
 > [!info]+ Details
 > **Type:** Capital City
 > **Level:** High
-> **Population:**
+> **Population:** 
 > **Demographics:** Shogunal officials, spirit-mediums, artisans, and naval families
 > **Ruler:** The shogunate
 

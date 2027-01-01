@@ -4,7 +4,7 @@ aliases:
   - Lethos
   - lethos, god of trickery
 title: Lethos, God of Trickery
-created: 2026-12-09T12:50:17.222Z
+created: 2027-01-01T14:43:25.017Z
 modified: 2026-09-26T17:18:39.513Z
 published: 2026-09-26T17:18:39.513Z
 enemy:
@@ -33,6 +33,7 @@ religious_symbol: A gold coin or amulet with an unsolvable labyrinth on its face
 sacred_animal: Fox
 sacred_colours: Silver and Gold
 ---
+
 
 > [!info]+ Details
 > **Category:** Greater Gods

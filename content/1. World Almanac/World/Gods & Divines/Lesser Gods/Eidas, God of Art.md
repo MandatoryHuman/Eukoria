@@ -4,7 +4,7 @@ aliases:
   - Eidas
   - eidas, god of art
 title: Eidas, God Of Art
-created: 2026-12-09T12:50:17.263Z
+created: 2027-01-01T14:43:25.032Z
 modified: 2026-09-26T17:18:39.552Z
 published: 2026-09-26T17:18:39.552Z
 tags:
@@ -34,6 +34,7 @@ sacred_animal: Peacock
 sacred_colours: Vibrant Magenta and Deep Green
 ---
 
+
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Lesser Gods/index|Lesser Gods]]
 > **Aspects:** Centre in Spirit
@@ -43,7 +44,7 @@ sacred_colours: Vibrant Magenta and Deep Green
 > **Religious Symbol:** A heavily used paint palette
 > **Sacred Animal:** Peacock
 > **Sacred Colours:** Vibrant Magenta and Deep Green
-> **Pantheons/Covenants:**
+> **Pantheons/Covenants:** 
 
 Eidas is the patron of creatives across [[1. World Almanac/World/Locations/Eukoria/index|Eukoria]]. Depicted often as an androgynous figure with hands stained in vibrant, ever-shifting pigments, Eidas represents the spark of inspiration. Their temples are not silent places of worship, but bustling galleries, messy studios, and grand amphitheatres where an act of creation is an act of prayer.
 

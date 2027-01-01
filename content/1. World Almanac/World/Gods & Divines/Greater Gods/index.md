@@ -4,12 +4,13 @@ aliases:
   - Greater God
   - Greater Gods
 title: Greater Gods
-created: 2026-12-09T12:50:17.211Z
+created: 2027-01-01T14:43:25.022Z
 modified: 2026-10-07T10:53:43.250Z
 published: 2026-10-07T10:53:43.250Z
 tags:
   - Lore
 ---
+
 
 > [!quote] "Do not pray to the monoliths for mercy. You might as well beg the hurricane to alter its course, or ask gravity to forgive your fall."
 

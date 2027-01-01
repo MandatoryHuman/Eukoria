@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Undying Sovereign
 title: The Undying Sovereign
-created: 2026-12-09T12:50:17.570Z
+created: 2027-01-01T14:43:25.179Z
 modified: 2026-09-26T17:18:39.716Z
 published: 2026-09-26T17:18:39.716Z
 tags:
@@ -20,6 +20,7 @@ pronouns: They/Them
 role: Supreme Ruler of Jhal
 status: Undead
 ---
+
 
 > [!info]+ Details
 > **Pronouns:** They/Them

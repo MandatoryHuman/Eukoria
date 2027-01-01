@@ -15,6 +15,7 @@ type: Treaty & Ceasefire
 date: 86 AW
 ---
 
+
 > [!info]+ Details
 > **Type:** Treaty & Ceasefire
 > **Location:** The Great Hulk, [[1. World Almanac/World/Locations/Eukoria/States/The Salvage-Pact of Oremourn/index|Oremourn]]

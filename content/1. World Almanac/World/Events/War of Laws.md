@@ -17,6 +17,7 @@ type: Divine War
 date: 10 BW–0 AW
 ---
 
+
 > [!info]+ Details
 > **Type:** Divine War
 > **Location:** The Heavens; [[1. World Almanac/World/Locations/Eukoria/index|Eukoria]]

@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Gods of Magic
 title: Gods of Magic
-created: 2026-12-09T12:50:17.237Z
+created: 2027-01-01T14:43:25.011Z
 modified: 2026-09-30T15:04:42.458Z
 published: 2026-09-30T15:04:42.458Z
 tags:
   - "#Lore"
 ---
+
 
 > [!quote] "To channel the power of the Canonical cycle is to speak the language of creation itself. We do not break the rules; we simply ask the wheel to turn."
 

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Kazarn Hegemony
 title: The Kazarn Hegemony
-created: 2026-12-09T12:50:17.448Z
+created: 2027-01-01T14:43:25.118Z
 modified: 2026-10-07T09:41:17.582Z
 published: 2026-10-07T09:41:17.582Z
 tags:
@@ -19,6 +19,7 @@ population: 1.2 Million
 religions: "[[Bella, Goddess of War]], [[Xerith, God of Erosion]]"
 ruler: "[[High Marshal Kaelen]]"
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Kazarn Hegemony/Bastion.md|Bastion]]

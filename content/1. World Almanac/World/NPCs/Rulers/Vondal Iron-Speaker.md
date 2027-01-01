@@ -3,7 +3,7 @@ publish: true
 aliases:
   - vondal iron-speaker
 title: Vondal Iron-Speaker
-created: 2026-12-09T12:50:17.572Z
+created: 2027-01-01T14:43:25.180Z
 modified: 2026-09-26T17:18:39.717Z
 published: 2026-09-26T17:18:39.717Z
 tags:
@@ -18,6 +18,7 @@ pronouns: He/Him
 role: Revolutionary
 status: Alive
 ---
+
 
 > [!info]+ Details
 > **Pronouns:** He/Him

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Absolve or Condemn
 title: Absolve or Condemn
-created: 2026-12-09T12:50:17.605Z
+created: 2027-01-01T14:43:25.188Z
 modified: 2026-09-26T17:18:39.723Z
 published: 2026-09-26T17:18:39.723Z
 tags:
@@ -12,6 +12,7 @@ tags:
 level: 12
 prerequisites: "[[Truthseeker Dedication - Feat 2|Truthseeker Dedication]], Providential Path"
 ---
+
 
 > [!info]+ Details
 > **Prerequisites:** [[Truthseeker Dedication - Feat 2|Truthseeker Dedication]], Providential Path

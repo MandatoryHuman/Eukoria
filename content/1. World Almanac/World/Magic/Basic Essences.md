@@ -3,10 +3,11 @@ publish: true
 aliases:
   - basic essences
 title: Basic Essences
-created: 2026-12-09T12:50:17.533Z
+created: 2027-01-01T14:43:25.156Z
 modified: 2026-10-07T09:41:41.494Z
 published: 2026-10-07T09:41:41.494Z
 ---
+
 
 > [!quote|author] Origin Myths of Eukoria
 > "Before the wheel of the four Fundamentals could turn, there had to be a space for it to turn within, and a force to set it in motion."

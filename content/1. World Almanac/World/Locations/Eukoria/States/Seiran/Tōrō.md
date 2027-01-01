@@ -3,7 +3,7 @@ publish: true
 aliases:
   - tōrō
 title: Tōrō
-created: 2026-12-09T12:50:17.369Z
+created: 2027-01-01T14:43:25.081Z
 modified: 2026-10-03T19:22:03.113Z
 published: 2026-10-03T19:22:03.113Z
 tags:
@@ -16,10 +16,11 @@ ruler: The harbour-masters and prefectural authorities
 type: Capital City
 ---
 
+
 > [!info]+ Details
 > **Type:** Capital City
 > **Level:** High
-> **Population:**
+> **Population:** 
 > **Demographics:** Coastal communities, ghost investigators, harbour-masters, and emissaries of Amnis
 > **Ruler:** The harbour-masters and prefectural authorities
 

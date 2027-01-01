@@ -15,6 +15,7 @@ type: State Formation
 date: 0 AW
 ---
 
+
 > [!info]+ Details
 > **Type:** State Formation
 > **Location:** [[God-Scar Strait]]; [[1. World Almanac/World/Locations/Eukoria/States/Meridia/Obolus/index|Obolus]]; [[1. World Almanac/World/Locations/Eukoria/index|Eukoria]]

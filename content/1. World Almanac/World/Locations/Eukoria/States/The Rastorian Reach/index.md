@@ -4,7 +4,7 @@ aliases:
   - The Rastorian Reach
   - Rastor
 title: The Rastorian Reach
-created: 2026-12-09T12:50:17.478Z
+created: 2027-01-01T14:43:25.131Z
 modified: 2026-10-07T10:55:04.257Z
 published: 2026-10-07T10:55:04.257Z
 tags:
@@ -20,6 +20,7 @@ population: '"650,000"'
 religions: "[[Vellora, Goddess of Sea and Storms]], [[Bella, Goddess of War]], [[Aethelgard, God of Relics]]"
 ruler: High Jarl
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Rastorian Reach/Hafnar.md|Hafnar]]

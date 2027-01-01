@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-12-09T12:50:17.905Z
+created: 2027-01-01T14:43:25.369Z
 modified: 2026-10-03T19:20:45.048Z
 published: 2026-10-03T19:20:45.048Z
 tags:
@@ -20,6 +20,7 @@ population: <% tp.system.prompt("Population?") %>
 religions: <% tp.system.prompt("Religions?") %>
 ruler: <% tp.system.prompt("Ruler?") %>
 ---
+
 
 > [!info]+ Details
 > **Capital:** <% tp.system.prompt("Capital City?") %>

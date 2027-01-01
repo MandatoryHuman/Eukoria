@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Jeniva
 title: Jeniva The Canvas
-created: 2026-12-09T12:50:17.578Z
+created: 2027-01-01T14:43:25.172Z
 modified: 2026-09-26T17:18:39.721Z
 published: 2026-09-26T17:18:39.721Z
 tags:
@@ -21,16 +21,17 @@ role: ""
 status: ""
 ---
 
+
 > [!info]+ Details
-> **Pronouns:**
-> **Ancestry:**
-> **Background:**
-> **Class/Profession:**
-> **Level:**
-> **Location:**
-> **Faction:**
-> **Role:**
-> **Status:**
+> **Pronouns:** 
+> **Ancestry:** 
+> **Background:** 
+> **Class/Profession:** 
+> **Level:** 
+> **Location:** 
+> **Faction:** 
+> **Role:** 
+> **Status:** 
 
 ![[Assets/NPCs/Jeniva The Canvas.webp|400]]
 

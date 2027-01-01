@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Cliff Archives
 title: The Cliff Archives
-created: 2026-12-09T12:50:17.492Z
+created: 2027-01-01T14:43:25.138Z
 modified: 2026-10-07T09:42:48.245Z
 published: 2026-10-07T09:42:48.245Z
 tags:
@@ -14,6 +14,7 @@ population: '"200,000"'
 ruler: The Curator Assembly
 type: Capital City
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital City

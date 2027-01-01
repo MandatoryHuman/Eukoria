@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Maris
 title: Maris Sin-Eater, Chosen of Forgiveness
-created: 2026-12-09T12:50:17.553Z
+created: 2027-01-01T14:43:25.167Z
 modified: 2026-09-26T17:18:39.695Z
 published: 2026-09-26T17:18:39.695Z
 tags:
@@ -20,9 +20,10 @@ role: Emissary and Diplomat
 status: Alive
 ---
 
+
 > [!info]+ Details
 > **Pronouns:** They/Them
-> **Ancestry:**
+> **Ancestry:** 
 > **Background:** Diplomat
 > **Class/Profession:** [[1. World Almanac/World/NPCs/Chosen Ones/index.md|Chosen One]]
 > **Level:** 10

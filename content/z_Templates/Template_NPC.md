@@ -3,7 +3,7 @@ publish: true
 aliases:
   - <% tp.file.title.toLowerCase() %>
 title: <% tp.file.title %>
-created: 2026-12-09T12:50:17.902Z
+created: 2027-01-01T14:43:25.366Z
 modified: 2026-09-26T17:18:52.594Z
 published: 2026-09-26T17:18:52.594Z
 tags:
@@ -18,6 +18,7 @@ pronouns: <% tp.system.prompt("Pronouns? (e.g., They/Them)") %>
 role: <% tp.system.prompt("Role?") %>
 status: <% tp.system.suggester(\["Alive", "Deceased", "Undead", "Unknown"], \["Alive", "Deceased", "Undead", "Unknown"]) %>
 ---
+
 
 > [!info]+ Details
 > **Pronouns:** <% tp.system.prompt("Pronouns? (e.g., They/Them)") %>

@@ -4,7 +4,7 @@ aliases:
   - Cavera
   - cavera, goddess of death
 title: Cavera, Goddess of Death
-created: 2026-12-09T12:50:17.217Z
+created: 2027-01-01T14:43:25.008Z
 modified: 2026-09-26T17:18:39.500Z
 published: 2026-09-26T17:18:39.500Z
 tags:
@@ -33,6 +33,7 @@ religious_symbol: A shattered pocketwatch
 sacred_colours: Crimson and Void Black
 sacred_plant: Strangler fig
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

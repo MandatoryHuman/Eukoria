@@ -3,10 +3,11 @@ publish: true
 aliases:
   - Eukoria
 title: Eukoria
-created: 2026-12-09T12:50:17.301Z
+created: 2027-01-01T14:43:25.053Z
 modified: 2026-10-07T11:10:31.109Z
 published: 2026-10-07T11:10:31.109Z
 ---
+
 
 > [!info] Eukoria is a realm defined by strict cosmological duality, complex divine hierarchies, and the pervasive, often volatile nature of magic. It is a world where faith, law, and arcane traditions are deeply intertwined, and where historical schisms continue to shape the lives of its inhabitants.
 

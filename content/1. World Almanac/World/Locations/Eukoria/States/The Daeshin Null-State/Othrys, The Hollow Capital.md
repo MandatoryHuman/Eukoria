@@ -4,7 +4,7 @@ aliases:
   - Othrys
   - othrys, the hollow capital
 title: Othrys, The Hollow Capital
-created: 2026-12-09T12:50:17.375Z
+created: 2027-01-01T14:43:25.085Z
 modified: 2026-10-07T09:42:40.700Z
 published: 2026-10-07T09:42:40.700Z
 tags:
@@ -16,10 +16,11 @@ ruler: None
 type: Ruined Capital / Quarantine Zone
 ---
 
+
 > [!info]+ Details
 > **Type:** Ruined Capital / Quarantine Zone
 > **Level:** 17
-> **Population:** ~2,000
+> **Population:** \~2,000
 > **Demographics:** Fleshwarps, Mutants, Exiles
 > **Ruler:** None
 

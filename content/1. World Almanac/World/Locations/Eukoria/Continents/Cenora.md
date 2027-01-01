@@ -3,7 +3,7 @@ publish: true
 aliases:
   - cenora
 title: Cenora
-created: 2026-12-09T12:50:17.307Z
+created: 2027-01-01T14:43:25.052Z
 modified: 2026-10-07T09:41:57.737Z
 published: 2026-10-07T09:41:57.737Z
 tags:
@@ -15,6 +15,7 @@ region: Eastern [[1. World Almanac/World/Locations/Eukoria/index|Eukoria]]
 size_length: Approx 1800km North to South, 2000km East to West
 type: Continent
 ---
+
 
 > [!info]+ Details
 > **Type:** Continent

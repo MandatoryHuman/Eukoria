@@ -4,7 +4,7 @@ aliases:
   - Aporia
   - aporia, god of fate
 title: Aporia, God of Fate
-created: 2026-12-09T12:50:17.247Z
+created: 2027-01-01T14:43:25.024Z
 modified: 2026-09-26T17:18:39.541Z
 published: 2026-09-26T17:18:39.541Z
 tags:
@@ -33,6 +33,7 @@ religious_symbol: A two-sided coin - one face depicting a detailed, branching tr
 sacred_animal: The Butterfly
 sacred_colours: Iridescent silver and Void black
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

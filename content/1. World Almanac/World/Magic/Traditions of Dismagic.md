@@ -3,10 +3,11 @@ publish: true
 aliases:
   - Dismagic
 title: Traditions of Dismagic
-created: 2026-12-09T12:50:17.538Z
+created: 2027-01-01T14:43:25.159Z
 modified: 2026-09-26T16:49:43.120Z
 published: 2026-09-26T16:49:43.120Z
 ---
+
 
 > [!quote|author] Manifesto of the Banned Traditions
 > "Let the orthodox beg the wheel to turn smoothly. We grasp the spokes, force them together, and let the friction burn away the impossible."

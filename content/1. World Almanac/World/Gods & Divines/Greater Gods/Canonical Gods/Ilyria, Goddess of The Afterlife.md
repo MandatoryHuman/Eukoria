@@ -4,7 +4,7 @@ aliases:
   - Ilyria
   - ilyria, goddess of the afterlife
 title: Ilyria, Goddess of The Afterlife
-created: 2026-12-09T12:50:17.219Z
+created: 2027-01-01T14:43:25.014Z
 modified: 2026-09-26T17:18:39.508Z
 published: 2026-09-26T17:18:39.508Z
 tags:
@@ -33,6 +33,7 @@ religious_symbol: A glowing blue spiral descending into a void
 sacred_animal: Jackal
 sacred_colours: Blue and Black
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]
@@ -76,7 +77,7 @@ Ilyria rarely acts upon the mortal plane, as their gaze is fixed upon the end of
 > [!info]+ Details
 > **Minor Boon:** Ilyria opens your eyes to the tether of Spirit. You gain a +1 status bonus to Perception checks to notice hidden or invisible undead, and you always know when a creature within 30 feet is close to death (at 0 Hit Points).
 > **Moderate Boon:** The Goddess places a protective ward upon your soul, shielding you from unnatural erasure. You gain resistance to Void damage equal to half your level, and you gain a +2 status bonus to saving throws against death effects.
-> **Major Boon:**
+> **Major Boon:** 
 > **Minor Curse:** The chill of the void seeps into your bones. You take a permanent -2 status penalty to saving throws against cold and void effects, and food tastes constantly of ash.
 > **Moderate Curse:** Your unnatural avoidance of death marks your soul like a scar. Any magical healing you receive restores only half the normal amount of Hit Points.
 > **Major Curse:** Ilyria decrees that your time is up, completely severing your spiritual tether to the mortal plane. You gain the Doomed 3 condition, which cannot be removed by any mortal magic. Furthermore, if you die, you cannot be resurrected by any means short of a direct intervention by a [[1. World Almanac/World/Gods & Divines/Greater Gods/index|Greater God]].

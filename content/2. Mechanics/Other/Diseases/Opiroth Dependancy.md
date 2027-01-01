@@ -4,12 +4,13 @@ aliases:
   - Opiroth Dependancy
   - opiroth dependancy
 title: Opiroth Dependancy
-created: 2026-12-09T12:50:17.678Z
+created: 2027-01-01T14:43:25.233Z
 modified: 2026-10-07T10:58:14.948Z
 published: 2026-10-07T10:58:14.948Z
 tags:
   - Disease
 ---
+
 
 # Opiroth Dependency - Disease 8
 

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Flotilla of the Unbound
 title: Flotilla of the Unbound
-created: 2026-12-09T12:50:17.330Z
+created: 2027-01-01T14:43:25.061Z
 modified: 2026-10-03T19:23:15.522Z
 published: 2026-10-03T19:23:15.522Z
 tags:
@@ -14,6 +14,7 @@ population: 45000 (Highly Transient)
 ruler: A shifting council of the most powerful Pirate Captains
 type: Capital
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital

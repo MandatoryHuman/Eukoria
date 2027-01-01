@@ -5,12 +5,13 @@ aliases:
   - Canonical
   - Canonical Gods
 title: Canonical Gods
-created: 2026-12-09T12:50:17.221Z
+created: 2027-01-01T14:43:25.016Z
 modified: 2026-09-30T15:03:54.304Z
 published: 2026-09-30T15:03:54.304Z
 tags:
   - "#Lore"
 ---
+
 
 > [!quote] "The Canonical Gods are the frictionless gears of the cosmos. Where their power flows, the laws of physics and nature behave exactly as they should. Rely on them, for they are the bedrock of our sanity."
 

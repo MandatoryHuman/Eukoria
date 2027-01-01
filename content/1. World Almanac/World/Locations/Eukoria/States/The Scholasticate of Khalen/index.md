@@ -4,7 +4,7 @@ aliases:
   - The Scholasticate of Khalen
   - Khalen
 title: The Scholasticate of Khalen
-created: 2026-12-09T12:50:17.490Z
+created: 2027-01-01T14:43:25.137Z
 modified: 2026-10-07T09:43:23.605Z
 published: 2026-10-07T09:43:23.605Z
 tags:
@@ -20,6 +20,7 @@ population: '"850,000"'
 religions: "[[Oclera, God of Knowledge]], [[Aureon, God of Commerce and Industry]], [[Syla, Goddess of Records]]"
 ruler: The Curator Assembly
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Scholasticate of Khalen/The Cliff Archives.md|The Cliff Archives]]

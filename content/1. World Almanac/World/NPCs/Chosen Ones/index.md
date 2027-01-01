@@ -3,10 +3,11 @@ publish: true
 aliases:
   - Chosen Ones
 title: Chosen Ones
-created: 2026-12-09T12:50:17.551Z
+created: 2027-01-01T14:43:25.166Z
 modified: 2026-09-21T23:19:18.903Z
 published: 2026-09-21T23:19:18.903Z
 ---
+
 
 > [!quote] "The monoliths do not walk among us, but they have hands. Be wary of the mortals who wield them."
 

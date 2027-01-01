@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Fathom-Court
 title: The Fathom-Court
-created: 2026-12-09T12:50:17.395Z
+created: 2027-01-01T14:43:25.093Z
 modified: 2026-10-07T10:55:04.259Z
 published: 2026-10-07T10:55:04.259Z
 tags:
@@ -20,6 +20,7 @@ population: Approx. 220,000
 religions: "[[Vellora, Goddess of Sea and Storms]], Ocean-domain divinities"
 ruler: The First Navigator
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Fathom-Court/The Floating Court.md|The Floating Court]]

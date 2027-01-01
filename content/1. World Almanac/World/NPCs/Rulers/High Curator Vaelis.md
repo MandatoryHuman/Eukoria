@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Vaelis
 title: High Curator Vaelis
-created: 2026-12-09T12:50:17.566Z
+created: 2027-01-01T14:43:25.176Z
 modified: 2026-09-26T17:18:39.710Z
 published: 2026-09-26T17:18:39.710Z
 tags:
@@ -19,16 +19,17 @@ role: ""
 status: ""
 ---
 
+
 > [!info]+ Details
-> **Pronouns:**
-> **Ancestry:**
-> **Background:**
-> **Class/Profession:**
-> **Level:**
-> **Location:**
-> **Faction:**
-> **Role:**
-> **Status:**
+> **Pronouns:** 
+> **Ancestry:** 
+> **Background:** 
+> **Class/Profession:** 
+> **Level:** 
+> **Location:** 
+> **Faction:** 
+> **Role:** 
+> **Status:** 
 
 (IMAGE)
 

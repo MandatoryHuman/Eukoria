@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Bramble-March
 title: The Bramble-March
-created: 2026-12-09T12:50:17.410Z
+created: 2027-01-01T14:43:25.109Z
 modified: 2026-10-07T09:43:23.594Z
 published: 2026-10-07T09:43:23.594Z
 tags:
@@ -15,6 +15,7 @@ region: North border of [[1. World Almanac/World/Locations/Eukoria/States/The Fi
 size_length: Roughly 200km long and 20km deep
 type: Magically Engineered Border Forest
 ---
+
 
 > [!info]+ Details
 > **Type:** Magically Engineered Border Forest

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - antora
 title: Antora
-created: 2026-12-09T12:50:17.304Z
+created: 2027-01-01T14:43:25.051Z
 modified: 2026-10-07T09:41:57.739Z
 published: 2026-10-07T09:41:57.739Z
 tags:
@@ -15,6 +15,7 @@ region: Western [[1. World Almanac/World/Locations/Eukoria/index|Eukoria]]
 size_length: Approx 1600km North to South, 1200km East to West
 type: Continent
 ---
+
 
 > [!info]+ Details
 > **Type:** Continent

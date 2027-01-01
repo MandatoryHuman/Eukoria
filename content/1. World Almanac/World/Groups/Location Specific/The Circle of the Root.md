@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Circle of the Root
 title: The Circle of the Root
-created: 2026-12-09T12:50:17.293Z
+created: 2027-01-01T14:43:25.048Z
 modified: 2026-09-26T17:18:39.577Z
 published: 2026-09-26T17:18:39.577Z
 allies: ""
@@ -14,13 +14,14 @@ region_influence: ""
 type: ""
 ---
 
+
 > [!info]+ Details
-> **Type:**
-> **Leader:**
-> **Headquarters:**
-> **Region/Influence:**
-> **Allies:**
-> **Enemies:**
+> **Type:** 
+> **Leader:** 
+> **Headquarters:** 
+> **Region/Influence:** 
+> **Allies:** 
+> **Enemies:** 
 
 (FACTION EMBLEM / BANNER IMAGE)
 

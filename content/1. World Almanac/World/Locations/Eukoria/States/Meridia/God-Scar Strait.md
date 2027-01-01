@@ -3,7 +3,7 @@ publish: true
 aliases:
   - god-scar strait
 title: God-Scar Strait
-created: 2026-12-09T12:50:17.339Z
+created: 2027-01-01T14:43:25.069Z
 modified: 2026-10-07T09:42:40.702Z
 published: 2026-10-07T09:42:40.702Z
 tags:
@@ -15,6 +15,7 @@ region: Central [[1. World Almanac/World/Locations/Eukoria/index|Eukoria]]
 size_length: 120km at its narrowest
 type: Oceanic Channel
 ---
+
 
 > [!info]+ Details
 > **Type:** Oceanic Channel

@@ -3,20 +3,24 @@ publish: true
 aliases:
   - aegis-gath
 title: Aegis-Gath
+created: 2027-01-01T14:43:25.140Z
+modified: 2026-10-03T19:22:03.159Z
+published: 2026-10-03T19:22:03.159Z
 tags:
   - "#Settlement"
 marker:
-demographics: 'Clerks, sanctioned mages, abjurers, and military families'
-level: 'High'
-population: ''
-ruler: 'Grand Hierophant Odanis'
-type: 'Capital City'
+demographics: Clerks, sanctioned mages, abjurers, and military families
+level: High
+population: ""
+ruler: Grand Hierophant Odanis
+type: Capital City
 ---
+
 
 > [!info]+ Details
 > **Type:** Capital City
 > **Level:** High
-> **Population:**
+> **Population:** 
 > **Demographics:** Clerks, sanctioned mages, abjurers, and military families
 > **Ruler:** Grand Hierophant Odanis
 

@@ -4,7 +4,7 @@ aliases:
   - The Sovereign Heptarchy of Idgorna
   - Idgorna
 title: The Sovereign Heptarchy of Idgorna
-created: 2026-12-09T12:50:17.503Z
+created: 2027-01-01T14:43:25.142Z
 modified: 2026-10-07T09:41:17.591Z
 published: 2026-10-07T09:41:17.591Z
 tags:
@@ -20,6 +20,7 @@ population: 1.1 Million
 religions: Ancestral Spirits, Lesser Gods, [[Maelis, Goddess of Fertility and Harvest]], [[Kurnos, God of Nature]]
 ruler: The [[Witan]]
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[1. World Almanac/World/Locations/Eukoria/States/The Sovereign Heptarchy of Idgorna/The Seven-Fold Canopy.md|The Seven-Fold Canopy]]

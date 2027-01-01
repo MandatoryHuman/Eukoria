@@ -16,6 +16,7 @@ type: Naval Coup
 date: 36 AW
 ---
 
+
 > [!info]+ Details
 > **Type:** Naval Coup
 > **Location:** The Eastern Seaboard of [[Cenora]]; The Floating Court

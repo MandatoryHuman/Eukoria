@@ -3,7 +3,7 @@ publish: true
 aliases:
   - heartbloom
 title: Heartbloom
-created: 2026-12-09T12:50:17.526Z
+created: 2027-01-01T14:43:25.151Z
 modified: 2026-10-23T13:21:38.947Z
 published: 2026-10-23T13:21:38.947Z
 tags:
@@ -15,12 +15,13 @@ ruler: ""
 type: ""
 ---
 
+
 > [!info]+ Details
-> **Type:**
-> **Level:**
-> **Population:**
-> **Demographics:**
-> **Ruler:**
+> **Type:** 
+> **Level:** 
+> **Population:** 
+> **Demographics:** 
+> **Ruler:** 
 
 (COAT OF ARMS / EMBLEM IMAGE) (CITY MAP IMAGE)
 

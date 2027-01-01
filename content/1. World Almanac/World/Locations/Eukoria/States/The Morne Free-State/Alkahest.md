@@ -3,7 +3,7 @@ publish: true
 aliases:
   - alkahest
 title: Alkahest
-created: 2026-12-09T12:50:17.462Z
+created: 2027-01-01T14:43:25.125Z
 modified: 2026-10-07T10:54:55.940Z
 published: 2026-10-07T10:54:55.940Z
 tags:
@@ -16,10 +16,11 @@ ruler: The syndicate of chief chirurgeons and master alchemists
 type: Capital City
 ---
 
+
 > [!info]+ Details
 > **Type:** Capital City
 > **Level:** High
-> **Population:**
+> **Population:** 
 > **Demographics:** Alchemists, chirurgeons, mercenaries, and refinery workers
 > **Ruler:** The syndicate of chief chirurgeons and master alchemists
 

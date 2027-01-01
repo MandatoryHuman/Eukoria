@@ -3,7 +3,7 @@ publish: true
 aliases:
   - the famine of jhal
 title: The Famine of Jhal
-created: 2026-12-09T12:50:17.182Z
+created: 2027-01-01T14:43:24.994Z
 modified: 2026-09-26T17:18:39.480Z
 published: 2026-09-26T17:18:39.480Z
 tags:
@@ -14,6 +14,7 @@ key_figures: "[[The Undying Sovereign]]"
 location: "[[1. World Almanac/World/Locations/Eukoria/States/The Jhalian Necrocracy/index|The Jhalian Necrocracy]]"
 type: Supernatural Disaster & State Formation
 ---
+
 
 > [!info]+ Details
 > **Type:** Supernatural Disaster & State Formation

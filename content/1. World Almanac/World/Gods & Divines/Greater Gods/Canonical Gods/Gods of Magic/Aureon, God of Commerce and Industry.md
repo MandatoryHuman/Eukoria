@@ -4,7 +4,7 @@ aliases:
   - Aureon
   - aureon, god of commerce and industry
 title: Aureon, God of Commerce and Industry
-created: 2026-12-09T12:50:17.236Z
+created: 2027-01-01T14:43:25.011Z
 modified: 2026-09-26T17:18:39.532Z
 published: 2026-09-26T17:18:39.532Z
 tags:
@@ -33,6 +33,7 @@ religious_symbol: A coin in the shape of a gear
 sacred_animal: Beaver
 sacred_colours: Gold and Bronze
 ---
+
 
 > [!info]+ Details
 > **Category:** [[1. World Almanac/World/Gods & Divines/Greater Gods/index.md|Greater Gods]]

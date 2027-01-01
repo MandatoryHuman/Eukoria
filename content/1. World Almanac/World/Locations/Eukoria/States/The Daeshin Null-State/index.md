@@ -3,7 +3,7 @@ publish: true
 aliases:
   - The Daeshin Null-State
 title: The Daeshin Null-State
-created: 2026-12-09T12:50:17.373Z
+created: 2027-01-01T14:43:25.084Z
 modified: 2026-10-07T10:53:43.253Z
 published: 2026-10-07T10:53:43.253Z
 tags:
@@ -19,6 +19,7 @@ population: Unknown, likely <100,000
 religions: "[[Aporia, God of Fate]], [[Thrum, God of Madness]], [[Lysia Bind-breaker, Goddess of Passion]]"
 ruler: Various Cult Leaders and Warlords
 ---
+
 
 > [!info]+ Details
 > **Capital:** [[Othrys, The Hollow Capital]] (Largely Abandoned)
